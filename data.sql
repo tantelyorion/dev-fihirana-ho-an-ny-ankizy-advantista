@@ -12,8 +12,6 @@
 --  Contenu        : 272 cantiques, 837 strophes, 3602 lignes
 --  Version schéma : 1.0.0
 --
---  Les paroles sont reproduites sans correction orthographique. Les droits sur le
---  contenu appartiennent à Imprimerie Adventiste Madagascar.
 --
 -- -------------------------------------------------------------------------------------
 --  STRUCTURE
