@@ -1,0 +1,9992 @@
+[database_info]
+title = "Hiran'Ankizy — Paroles"
+source_work = "Mihira miaraka amin'i Jesosy"
+language_code = "mg"
+editor = "Groupe Tantely ORION"
+copyright_holder = "Imprimerie Adventiste Madagascar"
+funded_by = "FMSE (Federasiona Madagasikara Atsimo Atsinanana)"
+schema_version = "1.0.0"
+
+[[hymns]]
+number = 1
+title = "TIAKO NY MIHIRA"
+source_file = "lyrics1.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tiako ny mihira",
+  "Hankalaza anao",
+  "Ry Jeso Mpamonjiko",
+  "Sy Tompoko",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Eny, hira fiderana",
+  "No atolotro Anao",
+  "Fa feno fifaliana",
+  "Ny fiainako;",
+  "Ny tànanao mihazona ny tanako",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Tiako ny mihaino",
+  "Ny teny Masinao",
+  "Sy manatanteraka",
+  "Ny sitrakao",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Eny, hira fiderana",
+  "No atolotro Anao",
+  "Fa feno fifaliana",
+  "Ny fiainako;",
+  "Ny tànanao mihazona ny tanako",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Tiako mitory",
+  "Ny fitiavanao",
+  "Tiako ho lazaina koa",
+  "Fa ho avy Ianao",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Eny, hira fiderana",
+  "No atolotro Anao",
+  "Fa feno fifaliana",
+  "Ny fiainako;",
+  "Ny tànanao mihazona ny tanako",
+]
+
+[[hymns]]
+number = 2
+title = "HO DERAIKO IANAO"
+source_file = "lyrics2.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ho deraiko Ianao,",
+  "Ry Mpamonjiko ô!",
+  "Nanome aina ho ahy,",
+  "Fo sy saina, Fanahy,",
+  "Masoandro, sakafo sy zava-tsoa",
+  "Ho deraiko Ianao,",
+  "Ry Mpamonjiko ô!",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ho deraiko Ianao,",
+  "Ry Mpamonjiko ô!",
+  "Noho ny Teninao",
+  "Izay nambaranao,",
+  "Ao anatin'ny Baiboly Masina",
+  "Ho deraiko Ianao,",
+  "Ry Mpamonjiko ô!",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ho deraiko Ianao,",
+  "Ry Mpamonjiko ô!",
+  "Fa na dia ny ainao",
+  "Dia nafoinao",
+  "Teo an-kazo fijaliana mba ho ahy",
+  "Ho deraiko Ianao,",
+  "Ry Mpamonjiko ô!",
+]
+
+[[hymns]]
+number = 3
+title = "DERAINAY IANAO RY RAY"
+source_file = "lyrics3.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Derainay Ianao ry Ray",
+  "Noho ireo soa nataonao ho anay izay marobe ka tsy voatanisanay,",
+  "Fa fisaorana no atolotray",
+]
+
+[[hymns]]
+number = 4
+title = "MISAOTRA ANAO JESO O!"
+source_file = "lyrics4.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Misaotra Anao Jeso ô! Noho ny fitiavanao",
+  "Tamin'ny herinandro",
+  "Niarahanay taminao",
+  "Misaotra Anao koa izahay",
+  "Noho ireo tantara soa",
+  "Nohenoinay teo amin'ny",
+  "Sekoly Sabatanay",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ampio 'zahay Jeso mba ho hendry toa Anao;",
+  "Tsy mba hanesoeso",
+  "Fa ho tia namana",
+  "he maniry koa izahay",
+  "Mba ho tahaka ny Ray,",
+  "Ka ny sitrapony ihany",
+  "No hataonay hatrany",
+]
+
+[[hymns]]
+number = 5
+title = "INDRETO NY MADINIKAO"
+source_file = "lyrics5.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Indreto ny madinikao,",
+  "Ry Jeosy Zoky tia,",
+  "Avy mba hiaotra Anao,",
+  "Jesosy ô, avia",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Mba raiso re, mba raiso re 'zao saotra aterinay izao",
+  "ka mba amboary izahay",
+  "Ho mendrika Anao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Finaritra, ry Jeso Zoky",
+  "Izany fo kelinay",
+  "Fa manana Anao ho toky",
+  "Sy Mpiahy anay",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Mba raiso re, mba raiso re 'zao saotra aterinay izao",
+  "ka mba amboary izahay",
+  "Ho mendrika Anao",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "He tena sambatra tokoa",
+  "'Zahay zandrikelinao",
+  "Fiainana ampoky ny soa",
+  "No iainanay izao",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Mba raiso re, mba raiso re 'zao saotra aterinay izao",
+  "ka mba amboary izahay",
+  "Ho mendrika Anao",
+]
+
+[[hymns]]
+number = 6
+title = "ENDREY IZANY HIRAN'NY LANITRA"
+source_file = "lyrics6.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Endrey izany hiran'ny lanitra!",
+  "Fa kanto sy mahafinaritra",
+  "Manainga ny foko hihira hoe:",
+  "Haleloia, haleloia",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Haleloia, Hiran'ny lanitra;",
+  "Haleloia,",
+  "Mahafinaritra",
+  "Haleloia ho an'Andriamanitra",
+  "Haleloia, haleloia",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Jesosy mitondra fiainana,",
+  "Hamelona anao izay torovana",
+  "Fitiavana tsy manam-paharoa",
+  "Haleloia, haleloia",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Haleloia, Hiran'ny lanitra;",
+  "Haleloia,",
+  "Mahafinaritra",
+  "Haleloia ho an'Andriamanitra",
+  "Haleloia, haleloia",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Fahasalamana sy hery koa,",
+  "Dia samy omeny antsitrapo",
+  "Fitiavana tsy manam-paharoa",
+  "Haleloia, haleloia",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Haleloia, Hiran'ny lanitra;",
+  "Haleloia,",
+  "Mahafinaritra",
+  "Haleloia ho an'Andriamanitra",
+  "Haleloia, haleloia",
+]
+
+[[hymns]]
+number = 7
+title = "MITEHAFA TANANA"
+source_file = "lyrics7.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Mitehafa tànana, rankizy kely ô!",
+  "Mitehafa tànana ho an'i Jeso",
+  "Tena mendrik'Azy anie ny hanaovanao hoe:",
+  "Mitehafa tànana, rankizy kely ô!",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ô, hobio, ankalazao, rankizy kely ô!",
+  "Ô, ankalazao 'lay Mpamonjinao",
+  "Dia Jesosy Tomponao izay tena tia anao",
+  "Mitehafa tànana, rankizy kely ô!",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Haleloia, miderà, rankizy ô!",
+  "Haleloia, miderà ho an'i Jeso",
+  "Asandrato avo anio zany hira maminao",
+  "Mitehafa tànana, rankizy kely ô!",
+]
+
+[[hymns]]
+number = 8
+title = "RAHA"
+source_file = "lyrics8.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Raha andraindrako ny tany vaovao",
+  "Solon'ny tranolay ety",
+  "'Zay hifaliako indrindra Jeso ô",
+  "Hihira ny fiderana Anao",
+  "Hidera ny hasoavanao",
+  "Hidera ny fitiavanao",
+  "Mandrakizay hankalaza Anao",
+  "Mandrakizay hanompoako Anao",
+  "Ka ny foko rehetra",
+  "Hidera anao Jeso.",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Raha hanavao 'zao rehetr'izao ny Ray",
+  "Ka hisy fiainambaovao",
+  "'Zay antenaiko indrindra Jeso ô",
+  "Hitoetra Aminao mandrakizay",
+  "Hidera ny hasoavanao",
+  "Hidera ny fitiavanao",
+  "Mandrakizay hankalaza Anao",
+  "Mandrakizay hanompoako Anao",
+  "Ka ny foko rehetra",
+  "Hidera anao Jeso.",
+]
+
+[[hymns]]
+number = 9
+title = "Feon-dakolosy, Renao ve ?"
+source_file = "lyrics9.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Feon-dakolosy, Renao ve ?",
+  "Miantso anao'Lay Tompo tia",
+  "Jeso 'Lay Mpamonjy, Miantso hoe :",
+  "\" Faingana re avia \"",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Haleloia, Haleloia",
+  "Avia rankizy, mifalia",
+  "Haleloia, Haleloia",
+  "Miantso Jeso tia",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Feon'ny trompetra, Renao ve ?",
+  "Jeso hoavy faingana",
+  "Ny olona rehetra dia handre,",
+  "Ny maty hitsangana",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Feon'I Jesosy, Renao ve ?",
+  "Mibitsika ao am-po-nao ao.",
+  "Jeso efa niantso elabe",
+  "Rankizy oh, Andao.",
+]
+
+[[hymns]]
+number = 10
+title = "TSOFY TSARA NY SODINA"
+source_file = "lyrics10.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tsofitsara ny sodinao,",
+  "Tendreo koa ny lokanganao",
+  "Ny feonao ezaho mba ho re izao;",
+  "Asandrato;",
+  "Hiderana ilay Mpamonjy tia",
+  "'Zay mitantana ny dia.",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ireo tebiteby avelao,",
+  "Ary ny sorisorinao",
+  "Apetraho eo an-tànan'i Kristy",
+  "Ka matokia;",
+  "Izy no hitondra ny entanao",
+  "Dia hiadana ianao",
+]
+
+[[hymns]]
+number = 11
+title = "HOY JESO TIA"
+source_file = "lyrics11.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Hoy Jeso tia \"Avia avia,",
+  "Manaraha Ahy",
+  "Na mora re na sarotra",
+  "Fa izaho tsy mandao\"",
+  "Mizotra soa ny dianao manaraha Azy,",
+  "Ho sambatra ianao",
+  "Haleloia midera",
+  "Ankalazao fatratra",
+  "Haleloia mihira",
+  "Azy 'zao rehetr'izao",
+  "Jesosy Mpanjakanao ekeo raiso izao",
+  "Ho sambatra ianao",
+]
+
+[[hymns]]
+number = 12
+title = "INDRETO JESO IZAHAY"
+source_file = "lyrics12.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Indreto Jeso izahay",
+  "Avy eto Aminao",
+  "Indreto Jeso izahay",
+  "Ianao no Mpanavotray",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Saotra, dera no atao",
+  "Ho an'ny Mpamonjy tsy mandao",
+  "Indreto Jeso izahay",
+  "Ianao no Mpanavotray.",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny vavaka izay atao",
+  "Mba henoy ka valio",
+  "Fisaorana ny Anaranao",
+  "Izay atao eto anio",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Saotra, dera no atao",
+  "Ho an'ny Mpamonjy tsy mandao",
+  "Indreto Jeso izahay",
+  "Ianao no Mpanavotray.",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Na dia nania, nanaram-po,",
+  "Izahay re izao.",
+  "Ry Tompo o, ovay ny fo",
+  "Aoka re mba honenanao",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Saotra, dera no atao",
+  "Ho an'ny Mpamonjy tsy mandao",
+  "Indreto Jeso izahay",
+  "Ianao no Mpanavotray.",
+]
+
+[[hymns.stanzas]]
+position = 7
+kind = "verse"
+lines = [
+  "Amboary Jeso ny fonay",
+  "Mba ho tia vavaka",
+  "Ary mba ho tahafinay",
+  "Toetranao 'zay miavaka",
+]
+
+[[hymns.stanzas]]
+position = 8
+kind = "refrain"
+lines = [
+  "Saotra, dera no atao",
+  "Ho an'ny Mpamonjy tsy mandao",
+  "Indreto Jeso izahay",
+  "Ianao no Mpanavotray.",
+]
+
+[[hymns]]
+number = 13
+title = "RAHA NY ANKIZY REHETRA"
+source_file = "lyrics13.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Raha ny ankizy rehetra",
+  "No afaka nanandra-peo",
+  "Dia ho niaraka nihira",
+  "Hankalaza Anao zahay",
+  "Dia ho niaraka nihira",
+  "Hankalaza Anao zahay",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Raha teo i zoky sy i zandry",
+  "Ka afaka nanandra-peo",
+  "Dia ho niaraka nihira",
+  "Hankalaza Anao zahay",
+  "Dia ho niaraka nihira",
+  "Hankalaza Anao zahay",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Raha teo i Dada sy i Neny",
+  "Ka afaka nanandra-peo",
+  "Dia ho niaraka nihira",
+  "Hankalaza Anao zahay",
+  "Dia ho niaraka nihira",
+  "Hankalaza Anao zahay",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Eny, hira fiderana",
+  "No atolotro Anao",
+  "Fa feno fifaliana",
+  "Ny fiainako;",
+  "Ny tànanao mihazona ny tanako",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Ndeha rankizy isika rehetra",
+  "Mba hitaona namana",
+  "Hiantso ny olona rehetra",
+  "Hankalaza an'i Jeso",
+  "Hiantso ny olona rehetra",
+  "Hankalaza an'i Jeso",
+]
+
+[[hymns]]
+number = 14
+title = "MANENO NY LAKOLOSY"
+source_file = "lyrics14.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ny lakolosy henoy, Miantso anao",
+  "Ary toa milaza hoe efa ora izao",
+  "Aoka hangina avokoa fa eto Jeso",
+  "Hira fiderana no aoka hatao",
+]
+
+[[hymns]]
+number = 15
+title = "TIANAY RY JESO"
+source_file = "lyrics15.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tianay, ry Jeso,",
+  "Raha Ianao Zokinay",
+  "Lavitra ny eso,",
+  "Falifaly izahay",
+  "Ny hira sy ny hoby re,",
+  "Hitohy tsy ho tapitra",
+  "Ka haleloia lehibe,",
+  "Ho zary hiran-danitra",
+  "Lavitra ny eso",
+  "Falifaly izahay",
+]
+
+[[hymns]]
+number = 16
+title = "NY LANITRA AO AMBONY"
+source_file = "lyrics16.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ny lanitra ao ambony ao",
+  "Ny ety an-tany koa",
+  "Dia miaraka manandra-peo",
+  "Midera Anao Tsitoha",
+  "Mpanjaka Masina tokoa",
+  "Ny Andriamanitray",
+  "Ry Tompo be famindram-po",
+  "'Zay hiakohofanay",
+  "Manenika izao rehetra izao",
+  "Ny voninahitrao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Mandraisa anio ny vavakay",
+  "Ka mihainoa anay;",
+  "Ary hamasino izahay",
+  "Hahay midera Anao",
+  "Mpanjaka Masina tokoa",
+  "Ny Andriamanitray",
+  "Ry Tompo be famindram-po",
+  "'Zay hiakohofanay",
+  "Manenika izao rehetra izao",
+  "Ny voninahitrao",
+]
+
+[[hymns]]
+number = 17
+title = "NAMAKO O, HIALA SASATRA IANAO"
+source_file = "lyrics17.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Namako ô, Raha hiala sasatra ianao",
+  "Ataovy ho re izao hira izao",
+  "Aoka mba hanakoako eran-tany",
+  "Na inona fiara handehananao :",
+  "«Hafaliana be",
+  "Ny eo amin ny Ray»",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Namako ô! Raha any an-tsekoly ianao",
+  "Ataovy tsara ny fianaranao",
+  "Asa aloha vao milalao",
+  "Na sarotra ianaro,ny lesonao :",
+  "«Fahombiazana",
+  "Ny eo amin ny Ray»",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Namako ô! Tsarovy tsara ao an-tsainao",
+  "Fa handalo fisedrana ianao",
+  "Nefa raha matoky an i Jesosy tia",
+  "Dia ho sambatra anio sy hodoria",
+  "«Mahasambatra ny eo amin ny Ray !",
+  "Dia ho sambatra anio sy hodoria",
+]
+
+[[hymns]]
+number = 18
+title = "JEHOVAH ANDRIAMANITRA DIA FITIAVANA"
+source_file = "lyrics18.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jehovah Andriamanitra dia fitiavana",
+  "Ny Baiboly manambara izany amiko",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Feno sy tanteraka ny fitiavany",
+  "Ny voary no nilaza izany tamiko",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Be fitiavana tokoa Andriamanitra",
+  "Ny masoandro no nilaza izany tamiko",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Be fitiavana tokoa Andriamanitra",
+  "Ny orana no nilaza izany tamiko",
+]
+
+[[hymns]]
+number = 19
+title = "ANDRIAMANITRA O, RAINAY"
+source_file = "lyrics19.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Andriamanitra ô, Rainay",
+  "Ray be fitia.",
+  "Misaotra Anao tokoa 'zahay,",
+  "Misaotra satria",
+  "Narovanao izahay,",
+  "Ka velon'aina",
+  "Sy nahatratra izao",
+  "Andronao lehibe",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Fanahy, saina sy ny fo,",
+  "Ô! Ray diovy",
+  "Ny vava,maso,tanana.",
+  "Ray o, mba arovy",
+  "Tsy ho azon'ny Satana,",
+  "Fa ho madio ho Anao",
+  "Ka hankato Anao",
+  "Rainay ô, hatrizay",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ka na aiza na aiza alehanay",
+  "Mba aza afoy",
+  "'Zay fantatrao fa soa ho anay",
+  "Ô, mba atoroy,",
+  "Mba hahazoanay",
+  "Ny famonjena anie.",
+  "Henoy ny vavakay",
+  "Rainay ô, maneke",
+]
+
+[[hymns]]
+number = 20
+title = "Ô! TANTARAO NY FITIAVAN'ANDRIAMANITRA"
+source_file = "lyrics20.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ô! tantarao ny fitiavan'Andriamanitra",
+  "Fa satrobolamena efa nomaniny",
+  "Homeny antsika,",
+  "Homeny antsika",
+  "Ho mariky ny fitiavany",
+  "Satroboninahitra",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Lazao ombieny ombieny ilay tantara soa",
+  "Ankajo fotsy lava efa nomaniny",
+  "Homeny antsika,",
+  "Homeny antsika",
+  "Ankajo fotsy lava",
+  "Efa nomaniny",
+]
+
+[[hymns]]
+number = 21
+title = "MANGA NY LANITRA"
+source_file = "lyrics21.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Manga ny lanitra ka falifaly aho",
+  "Eny sambatra tokoa",
+  "Faly aho satria Jesosy Tompoko",
+  "Mitoetra ato anatiko",
+  "Jeso 'lay Mpamonjiko",
+  "Efa nitsangana tokoa",
+  "Niakatra any an-danitra",
+  "'Lay Tompo Andriamanitra",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Mianatra Baiboly isa-maraina aho",
+  "Ka dia sambatra tokoa",
+  "Jeso mitantana ahy ka dia mihira aho",
+  "Eo ampandehanana",
+  "Jeso 'lay Mpamonjiko",
+  "Efa nitsangana tokoa",
+  "Niakatra any an-danitra",
+  "'Lay Tompo Andriamanitra",
+]
+
+[[hymns]]
+number = 22
+title = "AVELAO NY ZAZA HANANTONA AHY"
+source_file = "lyrics22.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Avelao ny zaza hanantona Ahy,hoy Jesosy",
+  "Fa an'izay toa azy ny fanjakan'ny lanitra",
+  "Raha tsy miova ianao ho toy ny zaza kely,",
+  "Tsy handova ny Fiainana,dia fiainana mandrakizay",
+]
+
+[[hymns]]
+number = 23
+title = "TOY NY ZAZAKELY REHETRA"
+source_file = "lyrics23.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Toy ny zazakely rehetra",
+  "Jesosy no tantanana",
+  "Nefa nitombo saina,toetra",
+  "Hery sy fitiavana",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Tiako ny hitombo koa",
+  "Amin'ny fitiavana",
+  "Tahaka an'i Jesosy soa",
+  "Manaja fa tsy miavona",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Jeso nitombo fahendrena",
+  "Sady be fitiavana",
+  "Nanahaka ny toetran-dRainy",
+  "Izay any an-danitra",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Tiako ny hitombo koa",
+  "Amin'ny fitiavana",
+  "Tahaka an'i Jesosy soa",
+  "Manaja fa tsy miavona",
+]
+
+[[hymns]]
+number = 24
+title = "IZA ZAO MANDONA"
+source_file = "lyrics24.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Do! do! do! ô! iza izao mandona?",
+  "Do! do! do! ô! iza moa izao?",
+  "Ny devoly no te hiditra ao",
+  "Tsia,tsia,tsia,tsy avelako ianao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Do! do! do! ô! iza izao mandona?",
+  "Do! do! do! ô! iza moa izao?",
+  "I Jesosy no te hiditra ao",
+  "Eny,eny,eny,midira Jeso ô!",
+]
+
+[[hymns]]
+number = 25
+title = "JESO'LAY MPIANDRY TSARA"
+source_file = "lyrics25.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jeso,'Lay Mpiandry tsara no mitarika ahy",
+  "Ho eo amin'ny ahimaintso mavana",
+  "Faly aho entiny miaraka Aminy",
+  "Isan'andro",
+  "Jeso no (Jesosy no) Mpiandry tsara (Mpiandry Tsara)",
+  "Izy no (Izy no) Mpanmonjy tena tia",
+  "Jeso no Jesosy no Mpiandry tsara (Mpiandry tsara)",
+  "Izy no (Izy no) Mpanmonjy tia",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Jeso, 'Lay Mpiandry mahalala tokoa",
+  "Ny amin'ny andian'ondriny",
+  "Raha misy mitady hamely azy ireo",
+  "Arovany",
+  "Entiny (Ho entiny) Ao ambala (Ao ambala)",
+  "Ny ondry izay (Ny ondry) tarihiny",
+  "Entiny (Ho entiny) Ao ambala (Ao ambala)",
+  "Ny ondry izay (Ny ondry) tarihiny",
+]
+
+[[hymns]]
+number = 26
+title = "HO AVY INDRAY JESOSY KRISTY"
+source_file = "lyrics26.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ho avy indray Jeso Kristy",
+  "Haka ny azy hafindra ary",
+  "Kely sisa ny fotoana",
+  "Ka miomana avokoa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny anjely no hanagona",
+  "Ireo voavonjy zay hiakatra",
+  "Ka trompetra no hotsofiny",
+  "Hanakoako mafy",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Reo tsy mahalala ilazao,",
+  "Fa hilaozana 'zao hita izao,",
+  "Ka ho any an-tany vaovao",
+  "Namboarina ho antsika",
+]
+
+[[hymns]]
+number = 27
+title = "TIAKO JESO"
+source_file = "lyrics27.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tiako Jeso, tiako tokoa",
+  "Izy nanaiky hamonjy ahy",
+  "Namonjy ahy mba tsy ho very",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Senton'ny fo, zava-manjo",
+  "Dia samy henony, fantany",
+  "Ka amboariny ho mahasoa",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Sambatra aho Jesosy o",
+  "Manana anao ho Mpiandriko;",
+  "Mpiandry tsara fanahy tokoa",
+]
+
+[[hymns]]
+number = 28
+title = "EFA AKAIKY NY ORA"
+source_file = "lyrics28.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Efa akaiky ny ora, tik,tak tik,tak",
+  "Hoy ny famantaranadro, tik,tak",
+  "Miainga izao, tik,tak tik,tak",
+  "Ho any amin'ny sekoly sabata vonona",
+]
+
+[[hymns]]
+number = 29
+title = "NY OLONA REHETRA NO TOKONY HAHALALA"
+source_file = "lyrics29.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "refrain"
+lines = [
+  "Ny olona rehetra no (Ny olona rehetra no)",
+  "Tokony hahalala avokoa (Tokony hahalala avokoa)",
+  "'Lay Mpamonjy Tompo soa, an'lay Mpamonjy soa",
+  "Jeso Kristy, Jeso Kristy",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Izy no lay lilia",
+  "Maniry eny an-dohasaha",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "refrain"
+lines = [
+  "Ny olona rehetra no (Ny olona rehetra no)",
+  "Tokony hahalala avokoa (Tokony hahalala avokoa)",
+  "'Lay Mpamonjy Tompo soa, an'lay Mpamonjy soa",
+  "Jeso Kristy, Jeso Kristy",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Ny ankzy dia lalainy",
+  "Izy no sakaizany",
+]
+
+[[hymns]]
+number = 30
+title = "IZAHO, IZAHO DIA AN'I JESOSY"
+source_file = "lyrics30.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Izaho ,izaho ,dia an'i Jesosy",
+  "Izaho , eny izaho, dia an'i Jesosiko",
+]
+
+[[hymns]]
+number = 31
+title = "MOA MIFANDRAY AMIN'I KRISTY"
+source_file = "lyrics31.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Moa mifandray amin'i kristy ny fiainantsika rehetra ety?",
+  "Moa hita'izao tontolo izao amintsika ve jesesy?",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Tazan'amiko ve jeso tazana aminao ve jeso (aminao ve i jesosy)",
+  "Mba mazava tsara moa zany maso, tena koa ,",
+  "Tazana aminao ve jeso",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Toetran'iza moa no asehonao endrik'iza koa no ataratrao",
+  "Reo namana diso lalana lavoanaty hantsana",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Tazan'amiko ve jeso tazana aminao ve jeso (aminao ve i jesosy)",
+  "Mba mazava tsara moa zany maso, tena koa ,",
+  "Tazana aminao ve jeso",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Azonao atao ny hirotsaka mba ho andrin'ireo zay trotraka",
+  "Ô! Atsory re zato sandrinao hamikrany izao",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Tazan'amiko ve jeso tazana aminao ve jeso (aminao ve i jesosy)",
+  "Mba mazava tsara moa zany maso, tena koa ,",
+  "Tazana aminao ve jeso",
+]
+
+[[hymns.stanzas]]
+position = 7
+kind = "verse"
+lines = [
+  "Toy ny boky iray voasoratra ny fiainantsika mivelatra",
+  "Eo imason'izao rehetr'izao zay mijery ny ato",
+]
+
+[[hymns.stanzas]]
+position = 8
+kind = "refrain"
+lines = [
+  "Tazan'amiko ve jeso tazana aminao ve jeso (aminao ve i jesosy)",
+  "Mba mazava tsara moa zany maso, tena koa ,",
+  "Tazana aminao ve jeso",
+]
+
+[[hymns]]
+number = 32
+title = "SAKAIZAKO MAHATOKY JESOSY"
+source_file = "lyrics32.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Sakaizako mahatoky jesosy",
+  "Mitanany ny tsiambaratelo",
+  "Tia ahy tokoa , eny fantatro izany",
+  "Sakaizako izy akaikin'ny fo",
+  "Na ory na faly aho Izy tsy mandao fa mitoetra eo anilako",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Koa tsy misy izay hampanahy ahy",
+  "Fa izy no mpiandry ahy",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Sakaizako mahatoky jesosy",
+  "Iriny koa ho sakaizinao",
+  "Sakaiza tia tsy mahafoy hatrizay",
+  "Sakaiza anio sy mandrakizay",
+  "Na ory na faly aho , izay tsy mandao fa mitoetra eo anilako",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Koa tsy misy izay hampanahy ahy",
+  "Fa izy no mpiandry ahy",
+]
+
+[[hymns]]
+number = 33
+title = "REHEFA TERAKA JESOSY TIA"
+source_file = "lyrics33.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Rehefa teraka Jesosy tia ,",
+  "Tao antranon'omby fahizay,",
+  "Indro tazana namiratra ery",
+  "Kintana soa iray",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ireo mpihiran'ny lanitra",
+  "Nanao hira fiderana koa",
+  "Nitoery vaovao maha sambatra",
+  "Fa teraka jesosy",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Nisy koa mpiandry ondry teo",
+  "Tonga mba hitsaoka azy re",
+  "Ny nentin'ny magy no mba jereo",
+  "Zava tsoa be dia be",
+]
+
+[[hymns]]
+number = 34
+title = "TSY HITA IZY"
+source_file = "lyrics34.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tsy hita izy, tsy hita izy,",
+  "Tsy hita ato jeso ..",
+  "Kanefa ato, kanefa ato",
+  "Fantatro fa ato jeso",
+]
+
+[[hymns]]
+number = 35
+title = "TIA ANAO JESO"
+source_file = "lyrics35.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tia anao Jeso. Tianay ,Jeso",
+  "Tena tia dia tia tokoa , tena tia tokoa",
+  "Havanao Jeso havanay",
+  "Jeso zoky tena maminao",
+  "Tena maminay",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Tia anay ianao tena tia tokoa havanay",
+  "Tena zoky maminay",
+  "Ka mba raiso na dia tsy mendrika , Jeso ô ny fitiavanay",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Tanjakao Jeso .Tanjakay , Jeso",
+  "Aro sady tokinao ,tena tokinay",
+  "Volanao , Jeso volanay ,Jeso",
+  "Izy no harenanao sy fanananay",
+  "Tia anay ianao tena tia tokoa havanay",
+  "Tena zoky maminay",
+  "Ka mba raiso na dia tsy mendrika , Jeso ô ny fitiavanay",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Tia anay ianao tena tia tokoa havanay",
+  "Tena zoky maminay",
+  "Ka mba raiso na dia tsy mendrika , Jeso ô ny fitiavanay",
+]
+
+[[hymns]]
+number = 36
+title = "FANTATR'I JESOSY AVOAKOA"
+source_file = "lyrics36.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Fantatr'i jesosy avokoa",
+  "Izay lazaina sy izay atao",
+  "Ny eritreritra ao am-po",
+  "Tsy misy miafina aminy",
+  "Tsia tsy misy mihitsy anie",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Hitan'i jesosy avokoa",
+  "Rehefa mandainga isika",
+  "Mangalatra na tsy mankato",
+  "Tsy misy miafina aminy",
+  "Tsy misy miafina aminy",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny tompo jesosy vonona",
+  "Hamela ny ota rehetra",
+  "Hanova ny toetra ratsy koa",
+  "Zay miantso azy ampiany",
+  "Tiany tokoa isika",
+]
+
+[[hymns]]
+number = 37
+title = "MPIANATRA ROALAHY"
+source_file = "lyrics37.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Mpianatra roalahy",
+  "Indreo tafiaraka",
+  "Mitantara sy miahiahy",
+  "Ny amin'i jeso",
+  "Masina ,marina,",
+  "No homboin'ireo ratsy fanahy",
+  "Nahonena tokoa",
+  "'Lay mpanjaka tsitoha",
+  "O! Tsy rariny re !",
+  "Vono ,eso, niaretany avokoa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Mpianatra roalahy",
+  "Indreo tafiaraka",
+  "Mitantara sy miahiahy",
+  "Ny amin'i jeso",
+  "Masina ,marina,",
+  "No homboin'ireo ratsy fanahy",
+  "Nahonena tokoa",
+  "'Lay mpanjaka tsitoha",
+  "O! Tsy rariny re !",
+  "Vono ,eso, niaretany avokoa",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Mpianatra roalahy",
+  "Indreo tafiaraka",
+  "Mitantara sy miahiahy",
+  "Ny amin'i Jeso",
+  "Masina ,marina,",
+  "No homboin'ireo ratsy fanahy",
+  "Nahonena tokoa",
+  "'Lay mpanjaka tsitoha",
+  "O! Tsy rariny re !",
+  "Vono ,eso, niaretany avokoa",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Mpianatra roalahy",
+  "Indreo tafiaraka",
+  "Mitantara sy miahiahy",
+  "Ny amin'i Jeso",
+  "Masina ,marina,",
+  "No homboin'ireo ratsy fanahy",
+  "Nahonena tokoa",
+  "'Lay mpanjaka tsitoha",
+  "O! Tsy rariny re !",
+  "Vono ,eso, niaretany avokoa",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Mpianatra roalahy",
+  "Indreo tafiaraka",
+  "Mitantara sy miahiahy",
+  "Ny amin'i Jeso",
+  "Masina ,marina,",
+  "No homboin'ireo ratsy fanahy",
+  "Nahonena tokoa",
+  "'Lay mpanjaka tsitoha",
+  "O! Tsy rariny re !",
+  "Vono ,eso, niaretany avokoa",
+]
+
+[[hymns]]
+number = 38
+title = "MOA FANTATRAO NAHOANA AHO???"
+source_file = "lyrics38.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Moa fantatrao nahoana aho",
+  "No falifaly toy izao ?",
+  "He fantatro, zava dehibe tokoa :",
+  "Jesosy velona",
+  "Moa fantatrao nahoana aho",
+  "Nahoana aho no mivavaka ?",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "He fantatro ,jesosy velona",
+  "Sasy mandre tokoa",
+  "Moa fantatrao nahoana aho",
+  "No tia soratra masina ?",
+  "Voalaza ao ny tena làlana",
+  "Mankany an-danitra ?",
+]
+
+[[hymns]]
+number = 39
+title = "'NJAY FA MANDONA"
+source_file = "lyrics39.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Njay fa mandona , mandona ao am-po",
+  "Ny feon'i Jesosy mpamonjiko",
+  "Toa mba miangavy ny mba hiditra ao",
+  "O! Mandrosoa , mandrosoa re ,Jeso",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Raha Jesosy no manjaka",
+  "Ho faly izay , ho sambatra aho",
+  "Tena azo antoka ny ho aviko",
+  "Satria Jesosy no mitarika ahy",
+]
+
+[[hymns]]
+number = 40
+title = "RAHA JESOSY NO AO AM-PO"
+source_file = "lyrics40.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Raha Jesosy no aho am-po , sambatra tokoa ,",
+  "Sambatra tokoa ny ao antrano",
+  "Raha Jesosy no aho am-po ,",
+  "Sambatra tokoa ny ao antrano",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Raha Neny akaikin'i Jeso ,sambatra tokoa ,",
+  "Sambatra tokoa ny ao antrano",
+  "Raha Neny akaikin'i Jeso ,",
+  "Sambatra tokoa ny ao antrano",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Raha Dada akaikin'i Jeso ,sambatra tokoa ,",
+  "Sambatra tokoa ny ao antrano",
+  "Raha Dada akaikin'i Jeso ,",
+  "Sambatra tokoa ny ao antrano",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Raha zoky akaikin'i Jeso ,sambatra tokoa ,",
+  "Sambatra tokoa ny ao antrano",
+  "Raha zoky akaikin'i Jeso ,",
+  "Sambatra tokoa ny ao antrano",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Raha zandry akaikin'i Jeso ,sambatra tokoa ,",
+  "Sambatra tokoa ny ao antrano",
+  "Raha zandry akaikin'i Jeso ,",
+  "Sambatra tokoa ny ao antrano",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "verse"
+lines = [
+  "Raha akaikin'i Jeso ny zazakely ,",
+  "Sambatra tokoa ny ao antrano",
+  "Raha akaikin'i Jeso ny zazakely,",
+  "Sambatra tokoa ny ao antrano",
+]
+
+[[hymns]]
+number = 41
+title = "FANTATRAO ?"
+source_file = "lyrics41.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Fantatrao ? jeso tia anao ,",
+  "Izy maty ho anao",
+  "Tiany ny ankizy rehetra",
+  "Tsy ataony tsinotsinona",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Fantatrao? Izy nanao",
+  "Ny voninkazo rehetra",
+  "Sy mandefa ho antsika",
+  "Fiorana izay mahasoa",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Fantatrao ? Jeso nandeha",
+  "Niakatr'any andanitra",
+  "Hanamboatra ho antsika",
+  "Fitoerana tsara tokoa",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Fantatrao ? Jeso ho avy",
+  "Araka ny teniny",
+  "Ka itobdra izay tia azy",
+  "Honina ány an-danitra",
+]
+
+[[hymns]]
+number = 42
+title = "JESO NO MANOMANA HO ANTSIKA"
+source_file = "lyrics42.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jeso no manomana ho antsika,",
+  "Toerana tsara ho mandrakizay,",
+  "Toerana kanto, tsy misy tomika,",
+  "Toerana mamy \"Ny tranon'ny Ray\".",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Izy niteny nampanantena",
+  "Fa tsy hpo ela ho avy indray",
+  "Ka miomana ianao mba hitsena",
+  "Fa tena tia ianao ho voaray",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny voavonjy ho sambatra ao,",
+  "Hiara-manjaka amin'i Jeso",
+  "Moa ve mba vonona koa ianao?",
+  "Omeo ho sasany madio re ny fo",
+]
+
+[[hymns]]
+number = 43
+title = "'NDAO RANKIZY"
+source_file = "lyrics43.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "'Ndao, ndao, rankizy ô,",
+  "Ho avy indray Jesosy",
+  "'Ndao, ndao, ho avy izy izao",
+  "'Ndeha ilazao ny Nosy",
+  "'Ndao, ndao, anio izao",
+  "Fa tsy ho ela ntsony",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Ho avy ndray Jesosinay",
+  "Faly dia faly ny fonay",
+  "Ho avy indray ny Tomponay",
+  "Ho avy handray anay",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "'Ndao, 'ndao, rankizy ô,",
+  "Aza manary toky",
+  "'Ndao, 'ndao, 'ndeha ilazao",
+  "Ny zandrinao sy zoky",
+  "'Ndao, 'ndao, aza ela re",
+  "Fa tsy ho ela intsony",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Ho avy ndray Jesosinay",
+  "Faly dia faly ny fonay",
+  "Ho avy indray ny Tomponay",
+  "Ho avy handray anay",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "'Ndao, 'ndao, rankizy ô,",
+  "Ny namanao tariho",
+  "'Ndao, 'ndao,anio izao",
+  "Tsy ampitso fa anio",
+  "'Ndao, 'ndao, faingana re",
+  "Fa tsy ho ela intsony",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Ho avy ndray Jesosinay",
+  "Faly dia faly ny fonay",
+  "Ho avy indray ny Tomponay",
+  "Ho avy handray anay",
+]
+
+[[hymns]]
+number = 44
+title = "RAHA NIVORY 'REO VAHOAKA SESEHENA"
+source_file = "lyrics44.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Raha nivory ireo vahoaka sesehena",
+  "Teo Jesosy no nifidy tsy terena",
+  "roambin'ny folo Hanambara ny hatry ny Filazantsara",
+  "Matio,Tadeo,Tomasy sy Bartolomeo,",
+  "Simona ilay Zelota, Filipo, Jaona, Andrea,",
+  "Mpanompo tena fatratra",
+  "Jakoba Jakoba zanak'i Alfeo sy Zebedio",
+  "PEtera sy Jodasy dia samy iray kilasy",
+  "Jodasy no no namadika",
+]
+
+[[hymns]]
+number = 45
+title = "RAHA NITENY ANAO"
+source_file = "lyrics45.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Raha niteny Ianao, tsy niahaino aho, Jeso",
+  "Raha niantsi anao,nihodina aho, Jeso",
+  "Raha namonjy Ianao, nihfika aho, Jeso",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Ka meloka aho eo imasonao",
+  "Ifonako Jeso ny ota izay natao",
+  "Ifonako tokoa 'zao hadalako 'zao meteza Tompo o,diovy aho",
+  "Mba tsy hanameloka ahy ny ra nalatsakao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Raha hijaly Ianao, namadika aho, Jeso",
+  "Raha nohomboana Ianao, naneso aho, Jeso",
+  "Raha maty Ianao, nandositra aho, Jeso",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Ka meloka aho eo imasonao",
+  "Ifonako Jeso ny ota izay natao",
+  "Ifonako tokoa 'zao hadalako 'zao meteza Tompo o,diovy aho",
+  "Mba tsy hanameloka ahy ny ra nalatsakao",
+]
+
+[[hymns]]
+number = 46
+title = "JESO TIA ANTSIKA"
+source_file = "lyrics46.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jeso tia antska ankizy marobe Koa mifalia, matokia, Minoa sy maneke",
+  "Koa mifalia, matokia, Minoa sy maneke",
+  "Ho tsara orina ny finoantska",
+  "Fa Jeso miambina sy mamonjy antsika",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Jeso tia ireo Ray sy Reny marobe",
+  "Koa mifalia, Matokia ry Dada sy Neny",
+  "Handray ny teniny izao isika izao",
+  "Hiara dia aminy izaho sy ianao",
+]
+
+[[hymns]]
+number = 47
+title = "FA NAHOANA IANAO..."
+source_file = "lyrics47.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Fa nahoana ianao",
+  "Mitomany toy izao",
+  "Mba lazao hoe iza moa?",
+  "Iza no tadiavinao?",
+  "Sao dia azoko atao",
+  "Ny mba manolo-tsaina anao",
+  "Iza no tadiavinao?",
+  "Maria o!Iza re lazao!",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Jeso no tadiaviko",
+  "Nefa dia tsy hitako",
+  "Lazao ahy raha ianao",
+  "No nangalatra azy tao",
+  "Teto no nitoerany",
+  "Nefa jereo fa foana ity",
+  "Aiza no alehako",
+  "Fa very ny Tompoko!",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Maria o!Mangina re",
+  "Jereo sy henoy ange",
+  "'Zaho no Jeso Tomponao",
+  "Velona hamonjy anao",
+  "Resiko ny fasana",
+  "Ny tany tsy nahahazona Ahy",
+  "Ndeha lazao ny namanao",
+  "Zao zava-dehibe izao",
+]
+
+[[hymns]]
+number = 48
+title = "TSY MISY NAMANA TSARA KOKOA"
+source_file = "lyrics48.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tsy misy namana tsara kokoa",
+  "Noho i Jeso sakaizako",
+  "Tsy misy havana mahafatra-po",
+  "Noho i Jeso zokiko",
+  "Na ao an-trano aho na milalao,",
+  "Na falifaly ahpo na mitalaho",
+  "Jeso manampy fa tsy mandao",
+  "Raiso Izy ho namanao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Be ftiavana, be indra-fo",
+  "Jesosy no Mpamonjiko",
+  "Izy no nalotra ny rany soa",
+  "Ho anao sy ho ahy koa",
+  "Omeko mba hanjakany ny fo.",
+  "Atolotro Azy ny talentako",
+  "Izay ananako foiko avokoa",
+  "Mba hanjakan'i Jeso.",
+]
+
+[[hymns]]
+number = 49
+title = "JESO NO TSY MANDAO"
+source_file = "lyrics49.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jeso no tsy mandao , no tsy mandao , no tsy mandao",
+  "Jeso no tsy mandao , tsy mandao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Jeso manafaka ,manafaka ,manafaka",
+  "Jeso manafaka heloka",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Jeso handray anay , handray anay , handray anay",
+  "Jeso handray anay rahatrizay",
+]
+
+[[hymns]]
+number = 50
+title = "LA LA LA LA LA"
+source_file = "lyrics50.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Lala , lala , la hihira aho (hira ) (Eny te hihira aho)",
+  "(hira )",
+  "(Eny te hihira aho)",
+  "Lala ,lala , la ho an'i Jeso",
+  "Ho an'i Jeso ny hirako",
+  "(hirako)",
+  "(Eny ho an'i jeso no.hirako)",
+]
+
+[[hymns]]
+number = 51
+title = "MOA HENONAO JESO MANDONA"
+source_file = "lyrics51.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Moa henonao jeso mandona Te hiditr'ao an-tranonao?",
+  "Vohay ka ampandrosoy izy , sakaiza, aza lavinao (Nahoana?)",
+  "Jeso kristy no fanzavana",
+  "Ny aizina ao am-po",
+  "Dia hanenika anao ny mazava",
+  "Hasambatra anao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Moa fantatrao jeso maniry ny honina ao am-ponao ao?",
+  "Eny roahiny lay ratsy raha izy no mitoetra ao (zany tokoa)",
+  "Jeso kristy no fanzavana",
+  "Ny aizina ao am-po",
+  "Dia hanenika anao ny mazava",
+  "Hasambatra anao",
+]
+
+[[hymns]]
+number = 52
+title = "REHEFA MIDITRA AO AM-PO"
+source_file = "lyrics52.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Rehefa miditra ao am-po jeso",
+  "Dia ho tompon'ny fiainana",
+  "Izy no hanjaka ao mandrakizay",
+  "Ny fanahiny no hampandre sy anao",
+  "Ka raha tonga ny devoly",
+  "Mba hamitaka anao",
+  "Hanankery ianao hamaly hoe :",
+  "\"Zaho zanak'i jeso \"",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ampidiro aoam-po jeso",
+  "Avelao izy hanjaka aho",
+  "Hosasany mba hadio re ny fo",
+  "Ho masina , ho mendrika azy koa",
+  "Ka raha tonga ny devoly",
+  "Dia sahy milaza hoe :",
+  "Tsia , tsia tsy anaiky anao aho",
+  "Fa mpandoto fo ianao",
+]
+
+[[hymns]]
+number = 53
+title = "TIAKO NY EO AKAIKINAO , JESO"
+source_file = "lyrics53.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tiako ny eo ankaikinao Jeso",
+  "Faniriako ny ho tantananao,",
+  "Ka ny tanako fihino aza avela",
+  "Ka anjakao re ry Tompo",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Miaraka mandeha aminao aho Jeso",
+  "Fahasambarana sy fitsaharana",
+  "No atolotrao ahy tsy misy intsony mam-panahy",
+  "Ambarako tsy afeniko fa aminao no misy ny soa",
+]
+
+[[hymns]]
+number = 54
+title = "AO AM- PON'I JESO"
+source_file = "lyrics54.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ao am- pon'i Jeso ny fitiavana",
+  "Ampy ho zaraina ho ahy sy ianao",
+  "Koa nahoana moa ianao no misento toizao",
+  "Aza manirery fa Jeso dia tianao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ao amin'i Jeso ny fiadanana",
+  "Omeny ho anao sy hoay koa",
+  "Ka nahoana moa ianao no misalasala izao",
+  "Mba handray izany ho anao koa",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Eo amin'i Jeso azo antoka",
+  "Ny fanatenana sy fandresena",
+  "Koa nahoana moa ianao no dia kivy toizao",
+  "Mitsangana ianao fa homeny hery vao",
+]
+
+[[hymns]]
+number = 55
+title = "'ZAHO ANIE RY JESOSY TIA ..."
+source_file = "lyrics55.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Zaho anie ry Jesosy tia",
+  "Te hanaraka anao",
+  "E! Maniry hiaradia",
+  "Aminao hatrizao",
+  "Ho eo anilanao tokoa",
+  "Eo no hany maha soa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Miraka mandeha , na aiza na aiza aleha",
+  "No atolotro Anao",
+  "Tsy hisaraka aminao Jeso",
+  "Tsy hisaraka aminao Jeso",
+  "Eny hatrety ary ho doria , ao an-tany vaovao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Zaho anie ry Jesosy tia",
+  "Te hanompo anao tokoa",
+  "Te hanao izay sitrakao",
+  "Hankatoa anao eram-po",
+  "Nefa kely ny hery re",
+  "Koa toahano , hatanjaho",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Miraka mandeha , na aiza na aiza aleha",
+  "No atolotro Anao",
+  "Tsy hisaraka aminao Jeso",
+  "Tsy hisaraka aminao Jeso",
+  "Eny hatrety ary ho doria , ao an-tany vaovao",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Zaho anie ry jesosy tia",
+  "Te hanaraka anao",
+  "Miramirana faly koa",
+  "N'inon'inona atao",
+  "Koa ampio aho re izao",
+  "Raiso re ka aza lavinao",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Miraka mandeha , na aiza na aiza aleha",
+  "No atolotro Anao",
+  "Tsy hisaraka aminao Jeso",
+  "Tsy hisaraka aminao Jeso",
+  "Eny hatrety ary ho doria , ao an-tany vaovao",
+]
+
+[[hymns]]
+number = 56
+title = "MANOMPOTOMPO SAMPY"
+source_file = "lyrics56.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Manompotompo sampy ka mitaraina",
+  "Zaza mahantra mila mpanampy sy tohanaina koa",
+  "Ianao Jeso no zoky miantra ny zaza",
+  "Ary koa mahavonjy ny zaza rehetra",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny andalam- pandrosoana omeo finoana",
+  "Ny rafimpiainana tena ambany no ivelomany",
+  "Ianao Jeso no zoky miantra ny zaza",
+  "Ary koa mahavonjy ny zaza rehetra",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Iza no mba hitory ny teny fiainana",
+  "Amin'ny zaza zay tena ory sy mahonena e!",
+  "Ianao Jeso no zoky miantra ny zaza",
+  "Ary koa mahavonjy ny zaza rehetra",
+]
+
+[[hymns]]
+number = 57
+title = "JESOSY O ,HARIVA NY ANDRO"
+source_file = "lyrics57.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jesosy ô, hariva ny andro",
+  "Efa ho dify izao ny masoandro",
+  "Mitoera aminay",
+  "Matahotr'izahay",
+  "Hiaritory foana izahay",
+  "Raha tsy ianao no miambina anay",
+  "Jesosy ô, meteza hitoetra",
+  "Ety an-dasinay",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Jesosy ô, ianao no mazava",
+  "Ny tahotray hisinda , ho rava",
+  "Hiposaka aminay",
+  "Ho sambatra izahay",
+  "Ny tsy finoana esory aminay",
+  "O! Misehoa mba ho tokinay",
+  "Jesosy ô, ianao no antenaina",
+  "Ianao no aronay",
+]
+
+[[hymns]]
+number = 58
+title = "RAHA MIHIRATRA NY ANDRONAO"
+source_file = "lyrics58.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Raha mihiratra ny andronao , o! Jereo Jeso",
+  "Fa izy eo anilanao na koa toa maloka ny andronao",
+  "Rahasem- bandrahona , o! Jereo Jeso",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Mozika",
+  "Mozika",
+  "Mozika",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Sambatra izahay manana anao , sambatr'izahay",
+  "Raha eo ankaikinao ho ampoky ny soa ny",
+  "Fiainanay sambatra izahay manana anao",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "La! La! La!",
+  "La! La! La!",
+  "La! La! La!",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Na milalao , matory , na man- deha o jereo Jeso",
+  "Fa izy eo anilanao na mitomany malahelo koa",
+  "Na koa faly ianao o! Jereo Jeso",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "verse"
+lines = [
+  "Mozika",
+]
+
+[[hymns]]
+number = 59
+title = "TAMIN'NY ALINA"
+source_file = "lyrics59.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tamin'ny alina teny antsaha nisy hazavana be",
+  "Zay nameno ny habakabaka , hazavana vetivety teo",
+  "Ka raikitahotr'ireo mpiandry ondry fahizay",
+  "Fanahin'anjelin'ny lanitra nihira teo",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Ny voninahitra ho any amin'ny avo indrindra",
+  "Ny voninahitra ho any amin'ny avo indrindra",
+  "Ary fiadanana ho ety",
+  "Amin'ny hankasitrahana",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Mety ho alina koa rehefa kelikely eo",
+  "No.hiverina ety jesosy ireo anjeliny maro be",
+  "Ho raikitahotr'indray angamba izao tontolo izao",
+  "F'izahay ankizy ho lanitra nihira teo",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Ny voninahitra ho any amin'ny avo indrindra",
+  "Ny voninahitra ho any amin'ny avo indrindra",
+  "Ary fiadanana ho ety",
+  "Amin'ny hankasitrahana",
+]
+
+[[hymns]]
+number = 60
+title = "HO AVY JESO"
+source_file = "lyrics60.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ho avy jeso , ho avy jeso",
+  "Te hahit'azy aho",
+  "Ho faly aho, ho faly aho",
+  "Hahitan'i jesosy",
+]
+
+[[hymns]]
+number = 61
+title = "AVY INDRAY KRISTY"
+source_file = "lyrics61.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Avy indray kristia avy indray Kirsty",
+  "Fifalimbe ho an'izay niomana hitsena azy",
+  "Fifaliambe ho an'izay niomana mba hitsena azy",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Aoka hovonona , aoka hovonona mba",
+  "Handraisan- tsika fifaliam- be andanitra mba",
+  "Andraisan- tsika fifaliam- be any andanitra",
+]
+
+[[hymns]]
+number = 62
+title = "DO - RE - MI"
+source_file = "lyrics62.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Do re mi , njay kristy",
+  "Mi fa so , njay jeso",
+  "Fa mi re , zay mandre",
+  "Do so do , ndao andao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Andao andao andao rankizy o ,",
+  "(Andao) 'ndao hirao ny do re mi fa so",
+  "(Andao) 'ndao hitsena an'i jeso",
+  "Do re mi fa so la so fa mi re do",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Do re mi , malakia",
+  "Mi fa so , hoavy izao",
+  "Fa mi re , ny alim-be",
+  "Do so do , ndao andao",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Andao andao andao rankizy o ,",
+  "(Andao) 'ndao hirao ny do re mi fa so",
+  "(Andao) 'ndao hitsena an'i jeso",
+  "Do re mi fa so la so fa mi re do",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Do re mi , matokia",
+  "Mi fa so , ka hirao",
+  "Fa mi re , mafy hoe",
+  "Do so do , ndao andao",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Andao andao andao rankizy o ,",
+  "(Andao) 'ndao hirao ny do re mi fa so",
+  "(Andao) 'ndao hitsena an'i jeso",
+  "Do re mi fa so la so fa mi re do",
+]
+
+[[hymns.stanzas]]
+position = 7
+kind = "verse"
+lines = [
+  "Do re mi , mifalia",
+  "Mi fa so , ianao",
+  "Fa mi re , fa ho re",
+  "Do so do , ny feo nao",
+]
+
+[[hymns.stanzas]]
+position = 8
+kind = "refrain"
+lines = [
+  "Andao andao andao rankizy o ,",
+  "(Andao) 'ndao hirao ny do re mi fa so",
+  "(Andao) 'ndao hitsena an'i jeso",
+  "Do re mi fa so la so fa mi re do",
+]
+
+[[hymns]]
+number = 63
+title = "JESO MIANTSO ANTSIKA MBA HIOMANA"
+source_file = "lyrics63.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jeso miantso antsika mba hiomana",
+  "Hiaraka Aminy any an-danitra",
+  "Iriny ho voavonjy isika rehetra",
+  "Hiaraka hitoetra Aminy",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Jeso miantso antsika hiova marina",
+  "Handresy ny fahalemena rehetra",
+  "Aoka hibanjina an'Azy ampinoana",
+  "Hiankina Aminy tanteraka",
+]
+
+[[hymns]]
+number = 64
+title = "INDRAY ANDRO ANY ITY 'ZAHO ITY"
+source_file = "lyrics64.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Indray andro any ity 'zaho ity",
+  "Dia hiseho eo amin'i kristy",
+  "Raha voasoratra any ny anarako re ,",
+  "Ho vohany ny lanitra",
+  "Raha voasoratra any ny anarako re ,",
+  "Ho vohany ny lanitra",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tsy maintsy hiseho eo koa ianao",
+  "Nefa raha jeso no namanao",
+  "Ka voasoratra any ny anaranao",
+  "Ho vohany ny lanitra",
+  "Raha voasoratra any ny anaranao",
+  "Ho vohany ny lanitra",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Tompo, raiso ho anao izahay",
+  "O! ovay mba ho zanakao indray",
+  "Ho voasoratra ao anaty boky",
+  "Ny anaranay rehetra anie",
+  "Ho voasoratra ao anaty boky",
+  "Ny anaranay rehetra anie",
+]
+
+[[hymns]]
+number = 65
+title = "IZA NO SAKAIZA MAHAFATRAPO"
+source_file = "lyrics65.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Iza no sakaiza mahafatrapo?",
+  "Jesosy no anarany",
+  "Tsara fanahy be indrafo?",
+  "Jesosy no anarany",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Na iza no mifandray aminao",
+  "Mba ilazao izao hafatra izao",
+  "Raiso Jesosy mba ho namanao",
+  "Dia ho voavonjy ianao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Iza no afaka hammonjy koa,",
+  "Raha sendra ny zava-manjo?",
+  "Tsy misy namana tsara kokoa",
+  "Mioatra noho i Jeso",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Na iza no mifandray aminao",
+  "Mba ilazao izao hafatra izao",
+  "Raiso Jesosy mba ho namanao",
+  "Dia ho voavonjy ianao",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Avo tokoa ny fitiavany",
+  "Ankalazao ary hirao",
+  "Indro atsotrany ny tànany",
+  "Ho ahy sy ho anao",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Na iza no mifandray aminao",
+  "Mba ilazao izao hafatra izao",
+  "Raiso Jesosy mba ho namanao",
+  "Dia ho voavonjy ianao",
+]
+
+[[hymns]]
+number = 66
+title = "AVIA JESOSY TOMPO"
+source_file = "lyrics66.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Avia Jesosy Tompo",
+  "Ato am-poko Ianao",
+  "Manjakà,monena ao",
+  "O!Ry Mpamonjiko",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ampidino ao am-poko",
+  "Ny fitiavanao",
+  "Hanavao ny toetrako",
+  "Ho tena zandrinao",
+]
+
+[[hymns]]
+number = 67
+title = "JESO NO NANAO AHY"
+source_file = "lyrics67.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jeso no nanao ahy",
+  "Tanteraka tena tsara",
+  "Jeso no nanao ahy",
+  "Fa tiany aho",
+]
+
+[[hymns]]
+number = 68
+title = "KANTO INDRINDRA NY ANARANY"
+source_file = "lyrics68.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Kanto indrindra,kanto indrindra",
+  "Ny anaran-tsoan'i Tompo Jeso",
+  "Mpanjaka lehibe be voninahitra",
+  "Kanto indrindra Tompo Jeso",
+  "Miaro ahy sy mikarakara tokoa",
+  "Ny fianako Izy",
+  "Tiavo Izy re ka miankohofa",
+  "Fa kanto indrindra ny fitiavany",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Kanto indrindra,kanto indrindra",
+  "Ny anaran-tsoan'i Tompo Jeso",
+  "Fa izy no nanao izao rehetra izao",
+  "Kanto indrindra ny anarany",
+  "Mpiandry lehibe vatolampy mandrakiza&y",
+  "Izy no ilay Tsitoha",
+  "Tiavo Izy re ka miankohofa",
+  "Fa kanto indrindra ny fitiavany",
+]
+
+[[hymns]]
+number = 69
+title = "RAHA MITOETRA ATO ANATIKO NY FANAHY MASINA"
+source_file = "lyrics69.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Raha mitoetra ato anatiko ny fanahy masina",
+  "Raha mitoetra ato anatiko ny fanahy masina",
+  "Mihira aho,mihira aho",
+  "Mihira aho tahaka an'i Davida",
+  "Mihira aho,mihira aho",
+  "Tahaka an'i Davida",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Raha mitoetra ato anatiko ny fanahy masina",
+  "Raha mitoetra ato anatiko ny fanahy masina",
+  "Mandresy aho,mandresy aho",
+  "Mihira aho tahaka an'i Samsona",
+  "Mandresy aho,mandresy aho",
+  "Tahaka an'i Samsona",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Raha mitoetra ato anatiko ny fanahy masina",
+  "Raha mitoetra ato anatiko ny fanahy masina",
+  "Mihaino aho,mihaino aho",
+  "Mihira aho tahaka an'i Samoela",
+  "Mihaino aho,mihaino aho",
+  "Tahaka an'i Samoela",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Raha mitoetra ato anatiko ny fanahy masina",
+  "Raha mitoetra ato anatiko ny fanahy masina",
+  "Mivavaka aho,mivavaka aho",
+  "Mihira aho tahaka an'i Daniela",
+  "Mivavaka aho,mivavaka aho",
+  "Tahaka an'i Daniela",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Raha mitoetra ato anatiko ny fanahy masina",
+  "Raha mitoetra ato anatiko ny fanahy masina",
+  "Mitia aho,mitia aho",
+  "Mihira aho tahaka an'i Jeso",
+  "Mitia aho,mitia aho",
+  "Tahaka an'i Jeso",
+]
+
+[[hymns]]
+number = 70
+title = "ZAZA KELY IZAHAY"
+source_file = "lyrics70.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Zaza kely izahay,",
+  "Mbola tsy mahay,",
+  "Mialona alona ao am-po,",
+  "Mifaneso koa,",
+  "Fa ny hany fantatray",
+  "Dia ny mifandray",
+  "Mifandray am-po sy mifanisy soa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Raiso ho Anao ry, ry Tompo tia ô,",
+  "Raiso ho Anao izao vavaka izao",
+  "Thirizo ho doria,",
+  "Tsy hiova sanatria",
+  "Ny fitiavanay mba ho Anao ry Ray",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny fijery sy ny feo",
+  "Dia mampseho",
+  "Ny fahadiovam-po",
+  "Ka ny ady indrandray,",
+  "Sy fanahy koa",
+  "Ifanaovanay",
+  "Dia mandalo sy miserana tokoa",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Raiso ho Anao ry, ry Tompo tia ô,",
+  "Raiso ho Anao izao vavaka izao",
+  "Thirizo ho doria,",
+  "Tsy hiova sanatria",
+  "Ny fitiavanay mba ho Anao ry Ray",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "O, rankizy o, avia",
+  "Mba hifankatia",
+  "Fa omen'i Jeso tia",
+  "Ho anao doria",
+  "Iry lapasoa iry",
+  "Ry ankoatra iry",
+  "Zay natokana ho anao doria, doria.",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Raiso ho Anao ry, ry Tompo tia ô,",
+  "Raiso ho Anao izao vavaka izao",
+  "Thirizo ho doria,",
+  "Tsy hiova sanatria",
+  "Ny fitiavanay mba ho Anao ry Ray",
+]
+
+[[hymns]]
+number = 71
+title = "NY ANKIZY REHEFA SAMBATRA"
+source_file = "lyrics71.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ny ankizy rehefa sambatra",
+  "Mihira lalandava izao",
+  "Toy izany no nanaovan'Andriamanitra azy",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny alika kely manao hoe:",
+  "O!o!o!o!o!o!",
+  "Toy izany no nanaovan'Andriamanitra azy",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny saka kely manao hoe:",
+  "Miao!miao!miao!miao!",
+  "Toy izany no nanaovan'Andriamanitra azy",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Ny ganagana manao hoe:",
+  "Ga!ga!ga!ga!ga!ga!",
+  "Toy izany no nanaovan'Andriamanitra azy",
+]
+
+[[hymns]]
+number = 72
+title = "AVIA FAINGANA RE RANKIZY"
+source_file = "lyrics72.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Avia faingana re rankizy,",
+  "Miarena fa maraina ny andro.",
+  "Samia mavitrika daholo",
+  "Ndao ary hitsambikimbikina e!",
+  "Hihirahira isika rehetra",
+  "Amin'izao maraina izao",
+  "Hihirahira isika rehetra",
+  "Ho ren'izao tontolo izao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Avia faingana re rankizy,",
+  "Voamaina ireo sakafo",
+  "Andao vorio ny mpianakavy",
+  "Lazao hoe:mazotoa homana",
+  "Misaotra anao zahay ry Ray",
+  "Noho izao sakafo atoandro izao",
+  "Ankasitrahanay tokoa",
+  "Misaotra fa sakafo soa",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Avia faingana re rankizy,",
+  "Indro efa tonga ny hariva",
+  "Raiso,diniho ny baiboly",
+  "Isika koa hahita tory",
+  "Hatory izahay Jeso",
+  "Ka avy mba hisaotra Anao",
+  "Noho ny fitahiana",
+  "Sy fiarovana ataonao",
+]
+
+[[hymns]]
+number = 73
+title = "ZAZA HENDRY IZAHAY"
+source_file = "lyrics73.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Zaza hendry izahay",
+  "Tsy mitabataba",
+  "Ato am-piangonana",
+  "Dia mangina tsara",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Jeso dia mijery anay",
+  "Sady falifaly",
+  "Izy dia maniry anay",
+  "Mba ho zaza hendry",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny mpampianatra tianay",
+  "Ka henoinay tsara",
+  "Dia mipetraka izahay",
+  "Tsy mitabataba",
+]
+
+[[hymns]]
+number = 74
+title = "TIAKO SATRIA..."
+source_file = "lyrics74.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tiako ny Reniko;tiako,tiako satria...",
+  "Satria ny tompo tia ahy sy ny Reniko ko",
+  "Jeso tia,tia ahy sy ny Reniko",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tiako ny Raiko;tiako,tiako satria...",
+  "Satria ny tompo tia ahy sy ny Reniko ko",
+  "Jeso tia,tia ahy sy ny Raiko",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Tiako ny Zandriko;tiako,tiako satria...",
+  "Satria ny tompo tia ahy sy ny Zandriko ko",
+  "Jeso tia,tia ahy sy ny Zandriko",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Tiako ny Zokiko;tiako,tiako satria...",
+  "Satria ny tompo tia ahy sy ny Zokiko ko",
+  "Jeso tia,tia ahy sy ny Zokiko",
+]
+
+[[hymns]]
+number = 75
+title = "NITONDRA NY ZAZA"
+source_file = "lyrics75.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Nitondra ny zaza ny Reny tao salema",
+  "Mba ho tahin'i Jeso",
+  "Kanefa voalaza fa tsy mba nekena",
+  "Mba ho rasn'i Jeso",
+  "Jeso niteny ireny zaza ireny",
+  "Ireny no tiako,ireny no tahiako",
+  "Izahay re,ry Neny mba ho ento eny",
+  "Ny ho tahaian'i Jeso",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Nitondra ny zaza ny reny tao salema",
+  "Mba handovan'i Jeso",
+  "Ireo no sahaza fa ireny no tena",
+  "No tena zanak'Andriamanitra",
+  "Izay tsy miova tahaka ny zaza",
+  "Dia tsy mba handova na tsy mendrka aza",
+  "Izahay re ry neny mba ho ento makeny",
+  "Mba handova an'i Jeso",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Nitondra ny zaza ny Reny tao salema",
+  "Hiaraka amin'ny Jeso",
+  "Fa na bitika aza tsy azo rarana",
+  "Haraka amin'ny Jeso",
+  "Na aiza,na aza,Jeso,no haleha",
+  "Na da sarotra aza,'zahay re mba handeha",
+  "zahay re ry neny mba ho ento makny",
+  "Hiaraka amn'ny Jeso",
+]
+
+[[hymns]]
+number = 76
+title = "TSARA RE NY ANDRO"
+source_file = "lyrics76.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tsara re ny andro,",
+  "Sambatsambatra ery",
+  "Ny voronkely maniditsidina",
+  "Raha hariva ny andro",
+  "Dia tsy misy mania",
+  "Ndreny fa samy mamonjy fodiana",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Sambatsambatra ery",
+  "Izy mianakavy",
+  "Mifankahita amin'ny zanany indray",
+  "Efa alina izao",
+  "Ao an-trano avy",
+  "Faly matory akain'ilay Ray",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Vao maraina mifoha",
+  "Fa handeha indray,",
+  "Raha vao miposaka ny masoandro.",
+  "Ilay lahy no aloha",
+  "Izy moa no mahay",
+  "NY toeran-kaleha hihazana indray",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Samba-tsambatra re",
+  "Ny voarnao ry Ray",
+  "Kolokoliona sy arovana koa",
+  "Fanomezana be",
+  "No atolotra anay",
+  "Ka saotra no asandratray,ry Jeso",
+]
+
+[[hymns]]
+number = 77
+title = "IREO ZAZA MANERANTANY"
+source_file = "lyrics77.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ireo zaza maneran-tany",
+  "Mahatsiaro sambatra",
+  "Rehefa miposaka ny masoandro",
+  "Mitondra aina vaovao",
+  "Ny rivotra malefadefaka",
+  "Mitondra fifaliana,",
+  "Mamelombelona fanahy",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ireo zaza maneran-tany",
+  "Mahatsiaro sambatra",
+  "Rehefa mba milalao rano",
+  "Toy ireo trondro maro koa",
+  "Ny orana izay milatsaka",
+  "Mitondra fifaliana,",
+  "Mamelombelona fanahy",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ireo zaza maneran-tany",
+  "Mahatsiaro sambatra",
+  "Raha mahalala Ilay Mpahary",
+  "Sady Mpikarakara koa",
+  "Na sarotra, na mora ny dia,",
+  "Andriamanitra mitahy",
+  "Manampy sy mitantana",
+]
+
+[[hymns]]
+number = 78
+title = "VONIKAZO SOA NO ATOLOTRO ANAO"
+source_file = "lyrics78.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Voninkazo soa no atolotro anao",
+  "Fa tiako tokoa ianao ry Neny ô!",
+  "Ny toetra tsara dia ananao",
+  "Tonga lafatra ny ftiavanao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Mba ho tahian'i Jeso tokoa anie",
+  "Ianao sy ny nataonao ry Neny ô!",
+  "Ho tsaroako ireo anatrao be dia be",
+  "Misaotra indrindra re ry Neny!",
+]
+
+[[hymns]]
+number = 79
+title = "TANY ANTRANON'I JESO"
+source_file = "lyrics79.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tany antranon'i Jeso Be raharaha fanao",
+  "Toy ny mamafa, manadio, mitoto vary koa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tsara ny tokatrano ety raha monina ao kristy",
+  "'Zao zavatsoa rehetra izao dia samy omeny anao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Na miasa na mianatra,na lasa milalao",
+  "Dia eo Jeso mananatra manampy amin'ny atao",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Ny tokatrano sambatra onenan'i Kristy",
+  "Hivoatra sy hisandratra ety sy hatrary",
+]
+
+[[hymns]]
+number = 80
+title = "TIAKO I DADA SY I NENY"
+source_file = "lyrics80.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tiako i Dada, tiako i Dada,",
+  "Fa miasa hanasoa;",
+  "Tiako i Dada, tiako i Dada,",
+  "Ka hankatoaviko",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tiako i Neny, tako i Neny,",
+  "Tia sy tsara fanahy",
+  "Tiako i Neny, tako i Neny,",
+  "Sitrako ho sambatra",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Tiako i Jeso, tiako i Jeso,",
+  "Be fitia, be indrafo",
+  "Tiako i Jeso, tiako i Jeso,",
+  "Jeso no Mpamonjiko",
+]
+
+[[hymns]]
+number = 81
+title = "FALIFALY IZAHAY"
+source_file = "lyrics81.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Falifaly izahay izao ankehitriny izao",
+  "Fa mahita anareo, Ray sy reny, zokinay",
+  "Faly re (izahay) Faly re (izahay)",
+  "'Zao ankehitriny izao (izahay faly re)",
+  "Faly re (izahay) Faly re izahay fa mahita anareo",
+  "Arahaba arahaba fa tratry ny anio",
+]
+
+[[hymns]]
+number = 82
+title = "MANAO AHOANA ISIKA REHETRA"
+source_file = "lyrics82.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Manao ahoana isika rehetra?",
+  "Mifaly fa mifankahita indray",
+  "Eto amin'ny sekoly sabata",
+  "Mahafinaritra",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Manao ahoana isika rehetra?",
+  "Ndao hiaraka mihira isika re",
+  "Ento amin'ny Sekoly Sabata",
+  "Mahafinaritra",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Manao ahoana isika rehetra?",
+  "Andao hiaraka mivavaka",
+  "Ka ny fanahy no hampianatra",
+  "Mahafinaritra",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Andeha ho etsy kely indray",
+  "Hijery vonikazo manitra",
+  "'Zay mampiseho ny endriky ny Ray",
+  "Be voninahitra",
+]
+
+[[hymns]]
+number = 83
+title = "MANDRAPIHAONA"
+source_file = "lyrics83.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Hirava isika",
+  "Ka dia veloma",
+  "Mandrapihaona",
+  "Amin'ny Sabata indray",
+  "Jesosy anie",
+  "Homba anareo",
+  "Hiaro anareo rehetra",
+]
+
+[[hymns]]
+number = 84
+title = "AKORY IANAREO"
+source_file = "lyrics84.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Akory ianareo,ianareo rehetra.",
+  "He tonga ny sabata,andro fitsaharana",
+  "Manahoana daholo ianareo rehetra",
+  "Faly izahay miarahaba anareo tonga soa",
+]
+
+[[hymns]]
+number = 85
+title = "FALY AHO...MAHITA ANAO ANIO"
+source_file = "lyrics85.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "He faly aho sakaiza,",
+  "Fa mahita anao anio",
+  "He faly aho sakaiza,",
+  "Satria mahita anao",
+  "Derao!derao! ny Tompo",
+  "Fa Izy nahatoy izao",
+  "He faly aho, sakaizako",
+  "Miarahaba anao anio",
+]
+
+[[hymns]]
+number = 86
+title = "HE HANDEHA IANAREO"
+source_file = "lyrics86.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "He handeha ianareo ka handao anay",
+  "O! Veloma hotahin'ny Tompo Jeso tia",
+]
+
+[[hymns]]
+number = 87
+title = "HE MISY MPAMANGY"
+source_file = "lyrics87.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "He misy mpamangy anio Salm,bonjour salam,bonjour",
+  "He misy mpamangy anio Salm,bonjour salam,bonjour",
+]
+
+[[hymns]]
+number = 88
+title = "MANAHOANA,MANAHOANA?"
+source_file = "lyrics88.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Manahoana,manahoana?",
+  "Faly tafahaona",
+  "Ravo mahita anao",
+  "Manahoana enao ?",
+]
+
+[[hymns]]
+number = 89
+title = "AKORY IANAO"
+source_file = "lyrics89.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Akory ianao ?",
+  "Salama ve ?",
+  "Anio tontolo anie",
+  "Jeso momba anao",
+]
+
+[[hymns]]
+number = 90
+title = "RAHA MIFANDAO ISIKA IZAO"
+source_file = "lyrics90.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Raha hifandao isika izao",
+  "Rankizy namako ô,",
+  "Aoka isika hivavaka hoe:",
+  "«Mombà anay Jeso. Amen",
+]
+
+[[hymns]]
+number = 91
+title = "VELOMA"
+source_file = "lyrics91.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Veloma.Veloma.",
+  "Veloma.Veloma.",
+  "Mandrapihaona indray anie!",
+  "Mandrapihaona indray!",
+]
+
+[[hymns]]
+number = 92
+title = "VITA HATREO INDRAY NY FIANARANAY"
+source_file = "lyrics92.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Vita hatreo indray",
+  "Ny fianaranay",
+  "Tompo ô! mba henoy",
+  "Ny fivavakay",
+  "O! tahio zahay",
+  "Ka tantano re",
+  "Hiarak'Aminao",
+  "Ho sambatra tokoa",
+  "Amen!",
+]
+
+[[hymns]]
+number = 93
+title = "FINOANA NO NAMPIRODANA"
+source_file = "lyrics93.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Finoana no nampirodana",
+  "Ilay mandan'i Jeriko",
+  "Eny tamin'ny finoana",
+  "Dia nirodana",
+]
+
+[[hymns]]
+number = 94
+title = "Ô FALIFALY ISAN'ANDRO"
+source_file = "lyrics94.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "O ! Falifaly isan'andro re",
+  "Satria tian'i Jeso izahay",
+  "Ka na lalao na asa no atao",
+  "Izy no manome tolotsaina",
+  "«Jeso,Jeso, Izy Mpampianatray",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "O! Falifaly isan'andro re",
+  "Fa mizotr'izao ny dianay",
+  "Na mafy ny lalankizoranay",
+  "Tsy ho kivy,handroso izahay",
+  "Jeso,Jeso, Izy Mpampianatray",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Any andro tena ho sambatra izahay",
+  "Fa hihaona Aminao re ry Ray",
+  "Volamena mamirapiratra",
+  "'Lay tanàna no vantaninay",
+  "Jeso,Jeso, hahita Anao 'zahay",
+]
+
+[[hymns]]
+number = 95
+title = "AVIA RY TANORA"
+source_file = "lyrics95.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Avia ry tanora, Avia mandrosoa",
+  "Araho Jesosy 'Lay Mpamonjinao",
+  "Isika rehetra samy hankato,",
+  "Hiara-mandresy ny ratsy ho lao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Avia ry tanora ô ka mba sahia",
+  "Handresy ny ota izay mitaona anao",
+  "Jesosy 'Lay Filohantsika miandry anao",
+  "Manantóna Azy izao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny miaramilan'i Jeso Kristy",
+  "Manana filamatra tsara tokoa:",
+  "Ho madio fo sy handroso fitia",
+  "Marina sy tsara toetra avokoa",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Avia ry tanora ô ka mba sahia",
+  "Handresy ny ota izay mitaona anao",
+  "Jesosy 'Lay Filohantsika miandry anao",
+  "Manantóna Azy izao",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Ekeko, ry Tompo, zany antsona",
+  "Ka indro ny foko raiso ka mba sasao",
+  "Ka omeo ahy ny Fanahinao",
+  "NY ditra tamin'ny lasa avelao\"",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Avia ry tanora ô ka mba sahia",
+  "Handresy ny ota izay mitaona anao",
+  "Jesosy 'Lay Filohantsika miandry anao",
+  "Manantóna Azy izao",
+]
+
+[[hymns]]
+number = 96
+title = "MIARAMILAN KELIN'I JESO"
+source_file = "lyrics96.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Miaramila kelin i Jesosy",
+  "Miaramila kelin i Jesosy",
+  "Mijoroa izao,Misehoa",
+  "Mitrakà ianao fa lehilahy",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Mitsangana ianao mitsangana ianao",
+  "Mitsangana ianao ka faingana",
+  "Efa akaiky anao ilay kanana",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Miaramila kelin i Jesosy",
+  "Miaramila kelin i Jesosy",
+  "Mandrosoa izao, Eo aloha ianao",
+  "Mitrakà ianao fa lehilahy",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Mitsangana ianao mitsangana ianao",
+  "Mitsangana ianao ka faingana",
+  "Efa akaiky anao ilay kanana",
+]
+
+[[hymns]]
+number = 97
+title = "FIFALIANA, HASAMBARANA"
+source_file = "lyrics97.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Fifaliana, hasambarana",
+  "Raha Jesosy monina ao am-po",
+  "Fifaliana, hasambarana",
+  "Raha Jesosy monina ao am-po",
+  "Ambarako,lazaiko",
+  "Tsy misalasala aho",
+  "Andramo ka izahao. O! sahia ianao",
+  "Ho sambatra tokoa,sambatra ianao",
+  "JAndramo ka izahao.",
+  "O! sahia ianao",
+]
+
+[[hymns]]
+number = 98
+title = "FONY IANAO MBOLA ZAZA"
+source_file = "lyrics98.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Fony ianao mbola zaza",
+  "Marina sady soa,",
+  "Mahitsy fo sy tsara laza,",
+  "Nitombo saina koa",
+  "Ny Ray dia tia anao,",
+  "''Zahay toy izany koa.",
+  "Hitovy Aminao",
+  "No tena tiako",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ho toa Anao no tiako Jeso",
+  "Fa hendry Ianao",
+  "Tsy atahorako ny eso",
+  "Raha miaraka Aminao",
+  "Tsy misy toa Anao",
+  "Tsara fanahy tokoa",
+  "Hanahaka Anao",
+  "No faniriako",
+]
+
+[[hymns]]
+number = 99
+title = "RY TANORA O METEZA"
+source_file = "lyrics99.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ry tanora o, meteza; miantso anao ny Tompo izao",
+  "He ny fony antra anao fa tiany ho sambatra hianao",
+  "Moa tsy fantatrao fa Izy dia nanavotra anao?",
+  "O! Omena Azy ny fona",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ry tanora o, meteza; Jeso miangavy anao",
+  "ô afoizo re ny ota sao dia hanimba anao",
+  "Na mangirifiry aza tsy hisy anenenanao",
+  "Raha mandà ny ratsy ianao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ry tanora o, meteza; Jeso miantso anao izao",
+  "Aoka Izy irery no fidionao mba bo Tomponao",
+  "Fa ny hatsaran-toetra dia hitombo eo Aminao",
+  "Ka handresy hatrany hianao",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Ry tanora o, meteza; Jeso no Mpitarika",
+  "Ndeha hitady ireo fanahy very mila famonjena izao",
+  "Ny talentanao rehetra dia hitombo avokoa",
+  "Ianao ho sambatra tokoa",
+]
+
+[[hymns]]
+number = 100
+title = "JESOSINAY O!"
+source_file = "lyrics100.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Fifaliana, hasambarana",
+  "Raha Jesosy monina ao am-po",
+  "Fifaliana, hasambarana",
+  "Raha Jesosy monina ao am-po",
+  "Ambarako,lazaiko",
+  "Tsy misalasala aho",
+  "Andramo ka izahao. O! sahia ianao",
+  "Ho sambatra tokoa,sambatra ianao",
+  "JAndramo ka izahao.",
+  "O! sahia ianao",
+]
+
+[[hymns]]
+number = 101
+title = "O! AMPIO , AMPIO AHO JESO"
+source_file = "lyrics101.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "O! Ampio , ampio aho jeso mba hitovy aminao",
+  "O! Ampio , ampio aho jeso mba hitovy aminao",
+]
+
+[[hymns]]
+number = 102
+title = "O! JESO , TIAKO TOKOA IANAO"
+source_file = "lyrics102.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "O! Jeso , tiako tokoa ianao",
+  "Tiako amin'ny foko rehetra",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Maniry ahohanarak'anao",
+  "Ny hanompo anao no sitrako",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Apetrako re eo aminao",
+  "Ka dia tantanao ny fiainako",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Omeko izao anao ny foko",
+  "Anao irery ka anjakao",
+]
+
+[[hymns]]
+number = 103
+title = "NY VOADY IZAY NATAOKO AMINAO"
+source_file = "lyrics103.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ny voady 'zay ataoko aminao, nataoko aminao,",
+  "Ekeo, jeso (Ekeo jeso)",
+  "Ny foko rehetra omeko anao, omeko anao",
+  "Ekeo jeso",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Izao rehetra tazako izao manakona ahy tsy hahita anao, kanefa (tantananao jeso)",
+  "Kanefa izay matoky anao handresy izao, sambatra re",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Mbola tanora mora mania, ka mora mania",
+  "Jereo, jeso",
+  "Tsy manankery hiadiana ety, hiadina ety",
+  "Jereo, jeso",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Izao rehetra tazako izao manakona ahy tsy hahita anao, kanefa (tantananao jeso)",
+  "Kanefa izay matoky anao handresy izao, sambatra re",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Omeo ahy ny fanahinao, ny fanahinao,",
+  "Omeo, jeso",
+  "Ka mba tafio ny herinao, tafio ny herinao",
+  "Omeo, jeso",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Izao rehetra tazako izao manakona ahy tsy hahita anao, kanefa (tantananao jeso)",
+  "Kanefa izay matoky anao handresy izao, sambatra re",
+]
+
+[[hymns]]
+number = 104
+title = "INDRETO IZAHAY"
+source_file = "lyrics104.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Indreto izahay",
+  "Manatona anao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Henoy jeso , henoy",
+  "Ny vavaka asandratray",
+  "SY hira koa manako",
+  "'Zay ventesinay",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Henoy ny vavakay",
+  "Ny fonay anjakao",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Henoy jeso , henoy",
+  "Ny vavaka asandratray",
+  "SY hira koa manako",
+  "'Zay ventesinay",
+]
+
+[[hymns]]
+number = 105
+title = "MOA MPANOMPO VONONA VE IANAO ?"
+source_file = "lyrics105.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Moa mpanompo vonona ve ianao?",
+  "Moa vitanao avokoa",
+  "'Rony asa nomena hatao ?",
+  "Moa ankasitrahany tokoa ?",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Misy rivitra mitsoka izao",
+  "Te hamono re ny jironao",
+  "Koa tandremo ny fanaovanjiro",
+  "Andrao dia hesorina aminao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Tsy ho ela hanakoako",
+  "'Zany feo miantso hoe :Avia",
+  "Dia hita maso ilay rahona",
+  "'Zay nomena ho famatarana",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Asehoy fa vonona ianao",
+  "Mba handova lanitra ary",
+  "Ka ho sambatra ao an-tany vaovao",
+  "Handray satroboninahitra",
+]
+
+[[hymns]]
+number = 106
+title = "TIAKO TOkOA IANAO JESO"
+source_file = "lyrics106.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tiako tokoa ianao , jeso",
+  "Tiako ny ho namanao",
+  "Tiako indrindra jesosy",
+  "Mpamonjiko ianao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tiako tokoa ianao , jeso",
+  "Fa toky hery ho ahy",
+  "Tiako indrindra jesosy",
+  "Tsara fanahy tokoa",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Jeso tsara indrindra",
+  "Rankizy o! Raisonao",
+  "Fiainana soa indrindra",
+  "Atolony ho ahy",
+]
+
+[[hymns]]
+number = 107
+title = "JESOSY , TIAKO TOKOA"
+source_file = "lyrics107.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jesosy tiako , tiako tokoa",
+  "Tiako amin'ny foko rehetra",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Maniry aho hanaraka anao",
+  "Ny hanampo anao no sitrako",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Apetrako re eo aminao",
+  "Ka dia tantano ny fiainako",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Omeko anao ny foko kely",
+  "Ho anao irery ka anjakao",
+]
+
+[[hymns]]
+number = 108
+title = "NA DIA MBOLA KELY AHO"
+source_file = "lyrics108.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Na dia mbola kely aho",
+  "Dia mitady an'i Kristy",
+  "Miarak'Aminy isan'andro",
+  "Sy miantra Aminy",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Jeso tena tia ahy",
+  "Maty mba ho soloko",
+  "Amin'ny foko rehetra",
+  "Tiako 'Lay Jesosiko",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Vonona aho handeha hatrany",
+  "Raha maniraka ahy Jeso",
+  "Na sia mbola kely aza",
+  "Fantatro ny feony",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Jeso tena tia ahy",
+  "Maty mba ho soloko",
+  "Amin'ny foko rehetra",
+  "Tiako 'Lay Jesosiko",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Jeso no mpanafaka ahy",
+  "Amin'ny ita rehetra",
+  "Faly aho mampiditra azy",
+  "Honina ao am-poko ao",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Jeso tena tia ahy",
+  "Maty mba ho soloko",
+  "Amin'ny foko rehetra",
+  "Tiako 'Lay Jesosiko",
+]
+
+[[hymns]]
+number = 109
+title = "IZAO DIA KINTANA HANAMBARA"
+source_file = "lyrics109.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Izaho dia kintana hanambara an'i Jesosy",
+  "Mamiratra ho Azy isan'andro fa tohanany",
+  "Izao kintana faly, mamiratra ,kintana ho an'i Jeso",
+  "Izao kintana faly, mamiratra ,kintana ho an'i jeso",
+]
+
+[[hymns]]
+number = 110
+title = "TIAKO HOHIRAINA JESO TIA"
+source_file = "lyrics110.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tiako ho hiraina , Jeso tia,",
+  "Ny anaranao 'zay mamiko",
+  "Finaritra aho hiaradia Aminao, ry Tompoko",
+  "Tiako ny ho vavolombelonao",
+  "Hilaza amin'ny namako",
+  "Ny fahasambarako satria hianao namonjy ahy tokoa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Iriko indrindra , Jeso Tompo",
+  "Ny hiara-miasa Aminao",
+  "Hanome voninahitra Anao zay no faniriako",
+  "Tiako ny namako rehetra",
+  "Mba samy hahafantatra",
+  "Ny fitiavanao izay maniry hamonjy azy ireo",
+]
+
+[[hymns]]
+number = 111
+title = "DO! DO! DO! DO!"
+source_file = "lyrics111.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Do, do, do, do,",
+  "Iza?",
+  "Do, do, do, do,",
+  "Izaho Jeso,",
+  "Hay Ianao;",
+  "Ry Tompoko ?",
+  "Avia,mandrosoa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Faly aho re mahita Anao,",
+  "Tonga mba mitsidika",
+  "'Ty foko kely ity",
+  "Tiako,Jeso, honenano",
+  "Ato anatiko izao",
+  "Aza miala re!",
+]
+
+[[hymns]]
+number = 112
+title = "MITSANGANA? MIHAZAVA"
+source_file = "lyrics112.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Mintsangàna,Mihazavà",
+  "Mihazavà,Mihazavà",
+  "Mitsangàna,Mihazavà",
+  "Fa tonga ny fahazavanao",
+  "Mitsangàna,Mihazavà",
+  "Mitsangàna,Mihazavà",
+  "Mitsangàna,Mihazavà",
+  "Fa tonga ny fahazavanao",
+]
+
+[[hymns]]
+number = 113
+title = "OMEKO ANAO JESO NY FOKO KELY"
+source_file = "lyrics113.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Omeko Anao Jeso ny foko kely",
+  "Omeko Anao Jeso ny foko kely",
+  "Omeko Anao Jeso ny foko kely",
+  "Omeko Anao tontolo hatr'izao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Hatr'izao ny foko efa lasanao",
+  "Hatr'izao ny foko efa lasanao",
+  "Hatr'izao ny foko efa lasanao",
+  "Jesosy ô, hazony ho Anao",
+]
+
+[[hymns]]
+number = 114
+title = "JESOSINAY Ô!"
+source_file = "lyrics114.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jesosinay ô!",
+  "Zaza izahay",
+  "Tonga hankalaza",
+  "Ny Anaranao",
+  "Na kely aza",
+  "Ka tsy mahay",
+  "Jesosinay ô!",
+  "Henoy zahay",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Jesosinay ô!",
+  "'Zay tianay",
+  "Avia mandraisa",
+  "Ny saotranay",
+  "Ka ny talenta",
+  "Sy ny fonay",
+  "Jesosinay ô",
+  "Raiso ho anao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Jesosinay ô!",
+  "Ho anay tokoa",
+  "Ny famonjena",
+  "'Zay vitanao",
+  "Tazony mafy",
+  "Mba ho Anao",
+  "Jesosinay ô",
+  "Ny fiainanay",
+]
+
+[[hymns]]
+number = 115
+title = "INDRO NY FOKO KELY"
+source_file = "lyrics115.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Indro ny foko kely",
+  "Omeko Anao",
+  "Ry Jeso ô! avia",
+  "Midira ao Ianao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny fokelinareo koa",
+  "Omeo ho Azy",
+  "Tiavo Jesosy soa",
+  "Fa tany ny ankizy",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny fotsika rehetra",
+  "Omeo omeo",
+  "Omeo tsy misy fetra",
+  "An'i Jeso, omeo",
+]
+
+[[hymns]]
+number = 116
+title = "MISY FAMONJENA"
+source_file = "lyrics116.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Misy famonjena tsy vidina omena anio",
+  "Ho an'ireo rehetra mino an'i Jeso",
+  "Raha misy mety ho sasany dia hadio",
+  "Mpamonjy tia mamindra fo Jeso",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Tsy haiko ho lazaina ny hafaliana anatiko ao",
+  "Satria,manaiky ahy koa Jeso",
+  "Ary ho ahy koa ny lanitra ao ambony ao",
+  "'Zay lova soa avy amin'i Jeso",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Raha Jesosy no manjaka ao am-potsika anio",
+  "Ka tempolin'ny Fanahy tokoa isika izao",
+  "Tsy ho ela dia ho tonga anaty rahona ao",
+  "Hamonjy antsika rehetr'izao Jeso",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Tsy haiko ho lazaina ny hafaliana anatiko ao",
+  "Satria,manaiky ahy koa Jeso",
+  "Ary ho ahy koa ny lanitra ao ambony ao",
+  "'Zay lova soa avy amin'i Jeso",
+]
+
+[[hymns]]
+number = 117
+title = "SATRO-DIADEMA"
+source_file = "lyrics117.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Satro-diadema miandry ahy ary",
+  "Miandry ahy ary,miandry ahy ary",
+  "Satro-diadema miandry ahy ary",
+  "Faly aho faly aho",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Akanjo fotsy lava miandry ahy ary",
+  "Miandry ahy ary,miandry ahy ary",
+  "Ankajo fotsy lava miandry ahy ary",
+  "Faly aho faly aho",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Seza volamena miandry ahy ary",
+  "Miandry ahy ary,miandry ahy ary",
+  "Seza volamena miandry ahy ary",
+  "Faly aho faly aho",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Lokanga volamena miandry ahy ary",
+  "Miandry ahy ary,miandry ahy ary",
+  "Lokanga volamena miandry ahy ary",
+  "Faly aho faly aho",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Jeso 'Lay Filoha miandry ahy ary",
+  "Miandry ahy ary,miandry ahy ary",
+  "Jeso 'Lay Filoha miandry ahy ary",
+  "Faly aho faly aho",
+]
+
+[[hymns]]
+number = 118
+title = "TOMPO MALAZA"
+source_file = "lyrics118.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tompo malaza,",
+  "Be herin-tsandry,",
+  "Ireto zaza",
+  "Efa sasa-miandry",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Tongava ety hanavaka",
+  "Mba ho ery izay mivavaka",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Reo zaza kely",
+  "Maro dia maro",
+  "Mila anjely",
+  "Afaka hiaro",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Tongava ety hanavaka",
+  "Mba ho ery izay mivavaka",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Raiso ka ento",
+  "Ho any Aminao",
+  "Ho afa-tsento",
+  "Fa tsy ho toy izao",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Tongava ety hanavaka",
+  "Mba ho ery izay mivavaka",
+]
+
+[[hymns.stanzas]]
+position = 7
+kind = "verse"
+lines = [
+  "He! efa ela",
+  "Ory izahay",
+  "Ady mafana",
+  "No atrehinay",
+]
+
+[[hymns.stanzas]]
+position = 8
+kind = "refrain"
+lines = [
+  "Tongava ety hanavaka",
+  "Mba ho ery izay mivavaka",
+]
+
+[[hymns.stanzas]]
+position = 9
+kind = "verse"
+lines = [
+  "Any Aminao",
+  "Ô! fantatray",
+  "Aina vaovao",
+  "Ho mandrakizay",
+]
+
+[[hymns.stanzas]]
+position = 10
+kind = "refrain"
+lines = [
+  "Tongava ety hanavaka",
+  "Mba ho ery izay mivavaka",
+]
+
+[[hymns]]
+number = 119
+title = "MISAOTRA ANAO JESO O!"
+source_file = "lyrics119.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Misaotra Anao Jeso o! noho ny fitiavanao",
+  "Tamin'ny herinandro niarahanay taminao,",
+  "Misaotra Anao koa izahay noho ireo tantara soa",
+  "Nohenoinay teo amin'ny Sekoly Sabatanay",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ampio 'zahay ry Jeso ho tahaka Anao;",
+  "Tsy mba hanesoeso fa ho tia namana,",
+  "He maniry koa izahay mba ho tahaka ny Ray",
+  "Ka ny sitrapony ihany no hataonay hatrany",
+]
+
+[[hymns]]
+number = 120
+title = "MANATRIKA ETO JESO"
+source_file = "lyrics120.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Minoa fa eto Jeso",
+  "Ka aoka hangina",
+  "Mangina izao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Misaotra Anao,Jeso o!",
+  "Fa Ianao nitahy",
+  "Ny zanakao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Jesosy o! ny foko re",
+  "Omeko ho anao",
+  "Monena ao",
+]
+
+[[hymns]]
+number = 121
+title = "MBA HO FANAJANA AN'I JESO"
+source_file = "lyrics121.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Mba ho fanajana an'i Jeso mivavaha toy izao",
+  "Mba ho fanajana an'i Jeso mivavaha toy izao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "NB: Ampiarahina amin'ny fihetsika: Mandohalika,manakipy ny maso, manondrika ny loha ary manakambana ny tànana",
+]
+
+[[hymns]]
+number = 122
+title = "FIOMANANA HO AMIN'NY VAVAKA"
+source_file = "lyrics122.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ndeha isika hiresaka",
+  "Zao maraina izao",
+  "Amin'Ilay Raintsika",
+  "Any an-danitra",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Akimpio ny masonao",
+  "Fa hivavaka",
+  "Dia akambano koa",
+  "Ireo tànana",
+]
+
+[[hymns]]
+number = 123
+title = "RAHA MIANTSO AN-TELEFAONINA"
+source_file = "lyrics123.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Raha miantso an-telefaonina aho",
+  "Dia mihaino ianao",
+  "Raha miantso an-telefaonina aho",
+  "Dia mihaino ianao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Raha miantso amin'ny vavaka aho",
+  "Dia mihaino Jeso",
+  "Raha miantso amin'ny vavaka aho",
+  "Dia henoin'ny Jeso",
+]
+
+[[hymns]]
+number = 124
+title = "TANORA Ô! ASANDRATO"
+source_file = "lyrics124.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tanora ô, mba asandrato ny hiranao",
+  "Ombay vavaka ireo rehetra kivy fo",
+  "Na zaza,na tanora,na ray sy reny koa,vonjeo",
+  "Ampaherezo avokoa,Tolory soa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Jeso ô! hazony izahay",
+  "Ho eo akaikinao",
+  "Hiaraka aminao",
+  "Ianao mitantana ny dïa",
+  "Ka azo antoka hotody soa àry",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny vavaka akarinay Aminao,Ray",
+  "Hijoro ho mahatoky hatrany anie izahay",
+  "Hahatsiaro sambatra,handeha ho irakao",
+  "Hampiditra ao ambalanao ireo ondrinao",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Jeso ô! hazony izahay",
+  "Ho eo akaikinao",
+  "Hiaraka aminao",
+  "Ianao mitantana ny dïa",
+  "Ka azo antoka hotody soa àry",
+]
+
+[[hymns]]
+number = 125
+title = "RAINAY 'ZAY ANY AN-DANITRA"
+source_file = "lyrics125.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Rainay 'zay any an-danitra,",
+  "Ankasitrahanay tokoa",
+  "Ireo fanomezana soa",
+  "Narotsakao mba ho anay",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny fitiavanao lehibe",
+  "Sy ny famelankeloka",
+  "Ao amin'i Jeso Kristy",
+  "Isaoranay Anao tokoa",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Misaotra Anao koa zahay",
+  "Noho ny hakanton'ireo",
+  "Zavatra noharinao",
+  "Izahay manodidina anay",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Misaotra Anao indrindra koa",
+  "Noho ny teninao Masina",
+  "'Zay mampahafantatra anay",
+  "An' Jeso 'Lay Mpamonjy soa",
+]
+
+[[hymns]]
+number = 126
+title = "TIAKO,TIAKO JESO TOMPO"
+source_file = "lyrics126.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tiako,tiako Jeso Tompo",
+  "Tiako Jeso Tompo Izy tia ahy koa",
+  "Tiako,tiako Jeso Tompo",
+  "Tiako Jeso Tompo Izy tena tia ahy",
+]
+
+[[hymns]]
+number = 127
+title = "TIAKO IANAO RY JESO TOMPO"
+source_file = "lyrics127.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tiako Ianao ry Jeso Tompoko",
+  "Ny anaranao no ankalazaiko",
+  "Tiako raha ny olona rehetra samy handre,",
+  "Hahalala ny fitiavanao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Ilay fitiavanao lehibe",
+  "Tsy hitsahatra ny fiderako Anao",
+  "Ry Jesosy Mpamonjioko",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Tiako Ianao ry Jeso Tompoko",
+  "Ianao no namonjy anay",
+  "Endrey ny hafalianay hahita Anao",
+  "Raha ho avy indray Ianao",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Ilay fitiavanao lehibe",
+  "Tsy hitsahatra ny fiderako Anao",
+  "Ry Jesosy Mpamonjioko",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Ireo asan'ny tànanao,ry Tompo ô,",
+  "Ny tany sy ny lanitra koa",
+  "Dia samy maneho aminay avokoa",
+  "Ny hankaton'ny Fitiavany",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Ilay fitiavanao lehibe",
+  "Tsy hitsahatra ny fiderako Anao",
+  "Ry Jesosy Mpamonjioko",
+]
+
+[[hymns]]
+number = 128
+title = "NY HO TIA ANAO"
+source_file = "lyrics128.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ny ho tia Anao no sitrako,",
+  "Ny ho tia Anao,Jeso",
+  "Ho tia Anao isan'andro ry Jeso",
+  "Ho tia sy hanoa Anao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ho tia ny ray sy reniko,",
+  "Ho tia azy ireo tokoa",
+  "Ho tia ireo ray aman-dReniko",
+  "Ho tia azy ireo tokoa",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ho tiako ireo namako,",
+  "Tena tiako avokoa",
+  "Ho tiako avokoa ireo namako",
+  "Tena tiako avokoa",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Ho tiako ny Baiboliko,",
+  "Vakiko sy arahiko",
+  "Ho tiako tokoa ny Baiboliko",
+  "Vakiko sy arahiko",
+]
+
+[[hymns]]
+number = 129
+title = "TSARA KOKOA NY TRANOKO"
+source_file = "lyrics129.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tsara kokoa ny tranoko",
+  "Tsy mbola misy toy izany",
+  "Ny lapasoa sy kanto",
+  "Tsy hahatratra ny hatsarany",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "'Lay tranoko dia perila",
+  "Sy volamena kanto indrindra",
+  "Ny toetrana misy ato",
+  "Moa azonareo an-tsaina ve?",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "'Lay tranoko any an-danitra",
+  "Jesosy manomana ho ahy",
+  "Sy ho an'izay tia Azy",
+  "Toerana 'zay tsara tokoa",
+]
+
+[[hymns]]
+number = 130
+title = "MOA VE NENY"
+source_file = "lyrics130.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Moa ve,(Moa ve) Neny (Neny) Fantatrao ?",
+  "Neny, (ry Neny ô) Neny, tiako ianao",
+]
+
+[[hymns]]
+number = 131
+title = "FITIAVANA"
+source_file = "Lyrics131.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Fitiavana,fitiavana,",
+  "'Zay no ambaran'ny Filazantsara",
+  "O! tiava re ny namanao tahaka ny tenanao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Fitiavana,fitiavana,",
+  "'Zay no ambaran'ny Filazantsara",
+  "Andriamanitra dia fitiavana Fitiavana",
+]
+
+[[hymns]]
+number = 132
+title = "HASAMBARANA ETO AN-TANY"
+source_file = "lyrics132.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Hasambarana eto an-tany",
+  "Moa misy ve zany?",
+  "Inona ary no atao?",
+  "Liana aho fa mba lazao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Mifampitantana hatrany Afrika",
+  "Mifampitanana any Argentine sy Meksika,",
+  "Any Eoropa,Chine,hatraty amintsika,",
+  "Mifampitanana",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Hasambarana eto an-tany",
+  "Moa misy ve zany?",
+  "Eny,tiavo re Jeso,",
+  "Raisonao ny tànana",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Mifampitantana hatrany Afrika",
+  "Mifampitanana any Argentine sy Meksika,",
+  "Any Eoropa,Chine,hatraty amintsika,",
+  "Mifampitanana",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Hasambarana eto an-tany",
+  "Moa misy ve zany?",
+  "Ny Baiboly no vakio",
+  "Aoka hifampitanana",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Mifampitantana hatrany Afrika",
+  "Mifampitanana any Argentine sy Meksika,",
+  "Any Eoropa,Chine,hatraty amintsika,",
+  "Mifampitanana",
+]
+
+[[hymns]]
+number = 133
+title = "IZAHO MANANA SARIBAKOLY ROA"
+source_file = "lyrics133.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Izaho manana saribakoly roa",
+  "Ianao anefa tsy manana",
+  "Saingy tiako ianao ka noho 'zany",
+  "Omeko anao ny anankiray",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Izaho manana manga tsara roa",
+  "Ianao anefa tsy manana",
+  "Saingy tiako ianao ka noho 'zany",
+  "Omeko anao ny anankiray",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Izaho manana paiso roa",
+  "Ianao anefa tsy manana",
+  "Saingy tiako ianao ka noho 'zany",
+  "Omeko anao ny anankiray",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Izaho manana Baiboly roa",
+  "Ianao anefa tsy manana",
+  "Saingy tiako ianao ka noho 'zany",
+  "Omeko anao ny anankiray",
+]
+
+[[hymns]]
+number = 134
+title = "TIAKO TOKOA 'ZAO TONTOLO 'ZAO"
+source_file = "lyrics134.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tiako tokoa 'Zao tontolo izao",
+  "Noharina mba hahasoa",
+  "Ahy sy anao Zandrin'i Jeso,",
+  "Isika tena tiany",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Hianao tiany Izaho tiany",
+  "Endrey 'zany fitiavany",
+  "'Zao rehetra àry 'zao 'zay tsara tokoa",
+  "Nataony ho ahy sy ho anao",
+]
+
+[[hymns]]
+number = 135
+title = "TIAKO NY ANY AM-PIANGONANA"
+source_file = "lyrics135.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tiako ny any am-piangonana",
+  "Mihira ny fitiavanao",
+  "Mihaino ny teny masina",
+  "Avy aminao ry Jeso",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tiako ny manao fanatitra",
+  "Izay omeko antsitrapo",
+  "Mba hisy maro hahafantatra",
+  "Ny Aminao ry Jeso",
+]
+
+[[hymns]]
+number = 136
+title = "MAZOTO AHO MANKANY"
+source_file = "lyrics136.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Mazoto aho mankany am-piangonana",
+  "Fa tiako ny mihira sy ny mivavaka",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Vakiako ny Baiboly fa tiako tokoa",
+  "Satria manoro ahy ny amin'i Jeso",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny ho tahaka Anao no tiako Jeso",
+  "Ka hanampy ny hafa sy mba ho hendry koa",
+]
+
+[[hymns]]
+number = 137
+title = "RAHA MIHIRA AO AM-PIANGONANA"
+source_file = "lyrics137.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Raha mihira ao am-piangonana",
+  "Dia mitsangana",
+  "Dia mipetraka isika handre ny tantara",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Mihainoa tsara, rankizy, sao misy ny tsy heno re",
+  "Ary hiara-mitsangana izao isika rehetra",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ka rehefa manontany",
+  "Ny mpampianatra,",
+  "Ny tànana no atsangana mba hamaliana",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Mihainoa tsara, rankizy, sao misy ny tsy heno re",
+  "Ary hiara-mitsangana izao isika rehetra",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Miteny amin'iJesosy",
+  "Rehefa mivavaka",
+  "Dia aondrika ny loha mba hanaja an'i Jeso",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Mihainoa tsara, rankizy, sao misy ny tsy heno re",
+  "Ary hiara-mitsangana izao isika rehetra",
+]
+
+[[hymns]]
+number = 138
+title = "TAO AMIN'NY TEMPOLY"
+source_file = "lyrics138.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tao amin'Lay Tempoly izay tao Jerosalema",
+  "Nisy zaza nampianatra ny raby vory teo",
+  "Jeso Kristy ilay zaza",
+  "Ary izay nambarany",
+  "Dia naneho fahalalana",
+  "Fahendrena lalina",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tsy nahita an'i Jeso ny ray amandreniny",
+  "Very hevitra tokoa telo andro izy ireo",
+  "Tena gaga sy variana",
+  "Rehefa nahatazana",
+  "Ilay zaza sy ireo raby",
+  "Niaraka niresaka",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Hoy Jesosy tamin'izay, raha namaly azy ireo",
+  "'Zaho tsy maintsy hitoetra eto an-tranon'ny Raiko",
+  "Na dia mbola kely aza",
+  "Jeso dia vonona",
+  "Ny hanao ny asan-dRainy",
+  "Izay any an-danitra",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Jeso zaza dia namaly ny fanontaniana",
+  "'Zay napetraky ny raby liana nihaino Azy ery",
+  "Gaga loatra izy ireo",
+  "Noho ny valinteniny",
+  "Sy ny fahalemem-panahy",
+  "'Zay nambabo fo tokoa",
+]
+
+[[hymns]]
+number = 139
+title = "TRANON'I JESO"
+source_file = "lyrics139.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tranon'ny Jesosy,",
+  "Ity trano ity,",
+  "Tranon'i Jesosy ka tiako.",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tranon'i Jesosy,",
+  "Tranon'i Jeso,",
+  "Tranon'i Jeso ka hajaiko",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Tranon'ny Jesosy,",
+  "Ity trano ity,",
+  "Tranon'i Jesosy koa aho",
+]
+
+[[hymns]]
+number = 140
+title = "O! MBA MANOMEZA"
+source_file = "lyrics140.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "O! mba manomeza, manomeza vola ho an'ny asan'ny Tomponao",
+]
+
+[[hymns]]
+number = 141
+title = "TSY HO SORENA MIHINTSY IANAO"
+source_file = "lyrics141.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tsy ho sorena mihintsy ianao",
+  "Tsy ho sorena mihintsy ianao",
+  "Aoka re mba hanao fanandramana",
+  "Miaraka amin'ny Tompo ianao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Jeso 'zaho hanaraka Anao",
+  "Jeso 'zaho hanaraka Anao",
+  "Izay mitady fahasambarana",
+  "Dia hahita azy ao Aminao",
+]
+
+[[hymns]]
+number = 142
+title = "JESOSY NANAO NY SAKAFO"
+source_file = "lyrics142.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jesosy nanao ny sakafo mahasoa,tena soa",
+  "Jesosy nanao ny sakafo mahasoa tokoa",
+]
+
+[[hymns]]
+number = 143
+title = "TANTARA IZAO"
+source_file = "lyrics143.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "1.Tanatara izao (henoy),",
+  "Tanatara izao (henoy),",
+  "Tanatara izao ka mihainoa tsara",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "2.Tadidinao ve (lazao),",
+  "Tadidinao ve (lazao),",
+  "Tadidinao ve ilay tantara teo ?",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "NB: 1. Alohan'ny tantara",
+  "2. Aorian'ny tantara",
+]
+
+[[hymns]]
+number = 144
+title = "MANDONA AM-BARAVARAM-POKO"
+source_file = "lyrics144.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Mandona am-baravaram-poko ao",
+  "Satana loza be",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Valiako tsy mihambahamba hoe:",
+  "Jesosy efa ao",
+  "Tsy mamerina miantso",
+  "Fa lasa manalavitra",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Mandona am-baravaran'ny fonao",
+  "Jesosy ka vohay!",
+]
+
+[[hymns]]
+number = 145
+title = "ANJELY MAZAVA"
+source_file = "lyrics145.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Anjely mazava no miambina ahy",
+  "Anjely mazava no eo anilako",
+]
+
+[[hymns]]
+number = 146
+title = "RANKIZY Ô!"
+source_file = "lyrics146.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Rankizy ô!",
+  "Raha manao fanatitra",
+  "Fantar izao:",
+  "Ataovy am-po",
+  "Aoka ho falifaly re",
+  "Sy ho miramirana",
+  "Ka hisaotra an'i Jeso",
+  "Hankasitraka",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tsarovy izao",
+  "Aoka tsy ho hadinoinao",
+  "Ny misaotra",
+  "Ilay Tomponao",
+  "Manome tsy tapaka",
+  "'Zay rehetra ilainao",
+  "Vatana salama koa",
+  "Omeny avokoa",
+]
+
+[[hymns]]
+number = 147
+title = "AVY ITY NY ALINA"
+source_file = "lyrics147.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Avy ity ny alina",
+  "Ka hatory 'zao",
+  "Jesosy ô henoinao",
+  "Ny fivavahako",
+  "Ô! tahio ny marary",
+  "'Reo kamboty koa",
+  "Ireo mahantra maro be",
+  "Vonjeo re!",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Atsory re ny tànanao",
+  "Ô! ry Jeso tia",
+  "Ny tebitebinay toneo",
+  "Ry Tompo ô jereo",
+  "Vangio,ampaherezo",
+  "Ireo zaza ireo",
+  "Ny alina lalovany",
+  "Arovanao",
+]
+
+[[hymns]]
+number = 148
+title = "MISAOTRA ANAO 'ZAHAY JESO"
+source_file = "lyrics148.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Misaotra Anao 'zahay Jeso;",
+  "Satria Ianao dia tia anay",
+  "Ampio 'zahay mba ho hendry",
+  "Hankato ny didinao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Raha miampy indray ny taonanay,",
+  "Ny fanirianay,Jeso,",
+  "Hanompo Anao na mbola zaza,",
+  "Hatr'izao sy mandrakizay",
+]
+
+[[hymns]]
+number = 149
+title = "ARAHABA! ARAHABA!"
+source_file = "lyrics149.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Arahaba! Arahaba! Arahaba ianao!",
+  "Arahaba tratry ny nahaterahanao",
+]
+
+[[hymns]]
+number = 150
+title = "ANKALAZAINTSIKA ANDROANY"
+source_file = "lyrics150.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ankalazaintsika androany",
+  "Ny fetin ny ankizy iray",
+  "Iza anefa re izany ?",
+  "Lazao mba ho fantatray.",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "[1 - Anaran ilay ankizy] no iantsoanao azy",
+  "Andro lehibe anio",
+  "Falifaly koa zahay",
+  "Miarahaba anao izao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "[2 - Ny taonan ilay ankizy] taona anao izao",
+  "ka misaora an i Jeso",
+  "Omeo ampifaliana",
+  "ho Azy Ny fanatitrao",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Notahianao fahizay,",
+  "Ny ankizy, Jeso o",
+  "O! tahio koa [2 - Anaran ilay ankizy]",
+  "Araka ny fombanao.",
+]
+
+[[hymns]]
+number = 151
+title = "HENOY ANGE"
+source_file = "lyrics151.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Henoy ange ! Henoy ange !",
+  "Henoinareo ry vahoaka",
+  "Henoy ange ! Henoy ange !",
+  "Ny adin i Davida sy Goliata",
+  "Indray mandeha raha niady ny Isiraely,",
+  "dia toy olon-kanosa",
+  "Tena toran-kovitra",
+  "Ireo filistina kosa vonona sy nibitaka",
+  "Sahy nihaika fa i Goliata, no nianteherany",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Henoy ange ! Henoy ange !",
+  "Henoinareo ry vahoaka",
+  "Henoy ange ! Henoy ange !",
+  "Ny anatra ho antsika eto izao",
+  "Raha niantsoanto i Goliata Sady nanantona,",
+  "Dia indro i Davida kely, Tamy nihazakazaka",
+  "Nasiany ny Antsamotady, tamin ny anaran i Jehovah",
+  "Hoho ny finoana, resy i Goliata,",
+  "Fa nandresy i Davida",
+]
+
+[[hymns]]
+number = 152
+title = "NISY FIARA IZAY NATAO"
+source_file = "lyrics152.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Nisy fiara zay natao",
+  "tao ambony Neily",
+  "Zazakely zay no tao,",
+  "Nambenan ny anjely",
+  "O, matoria, Mosesy, matoria",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Ny Tompo mila anao",
+  "Hanao ny asany",
+  "Ny Tompo mila anao",
+  "Hanao ny asany",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Tao anaty fiara tao,",
+  "Mosesy natory",
+  "Nisy annjely niambina,",
+  "Zay niaro azy",
+  "Mitomboa tsara, Mosesy kely o",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Ny Tompo mila anao",
+  "sy mila ahy koa.",
+  "Ny Tompo mila anao",
+  "sy mila ahy koa.",
+]
+
+[[hymns]]
+number = 153
+title = "JONA"
+source_file = "lyrics153.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Henoinareo ange ity tantara iray :",
+  "Jona dia tovolahy nirahin Andriamanitra",
+  "Hitory ao Ninive;",
+  "Hilaza sy hampahafantatra ny hafatry ny Ray",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tsy nankato Jona, indrisy indrisy,",
+  "Fa lalankafa indray no indro fa nizorany,",
+  "Zay tiany no nataony",
+  "Ny hafatra tsy nentiny fa he nandositra izy.",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Tian Andriamanitra hanarina i Jona",
+  "Ka rivo-doza be no indro fa nalefany",
+  "Nahatsiaro tena i Jona,",
+  "Naneho fibebahana, Niaiky ny hadisoany",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Ny alaolana any anaty rano, Natsipy i Jona",
+  "mba hampitsahatra indray ny tafiotra",
+  "Io trondro lehibe iray",
+  "Nitelina an i Jona",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Tsy maty i Jona tao anaty trondro",
+  "Fa io nivavaka, nana-pakevitra indray ny hanka ny Tompo",
+  "Handeha ho any Ninive",
+  "Hitory sy hanompo",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "verse"
+lines = [
+  "Telo andro avy eo indry ery Jona",
+  "Fa tafa-petraka tsy lavitra morona",
+  "Ka dia nitsangana izy",
+  "Handeha ho any Ninive, Hitory ao antanana",
+]
+
+[[hymns]]
+number = 154
+title = "INDRAY HARIVA IZAY"
+source_file = "lyrics154.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Indray hariva izay",
+  "Raha nidina mba handro,",
+  "Ny andriam-bavy izay tsara tarehy",
+  "Zanaky ny mpanjaka lehibe",
+  "Dia nahita fiara kely zozoro",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tiako io fiara io,",
+  "Ndeha alao re mba ho ahy",
+  "Hijereko izay ao anatiny,",
+  "Hoy ny andriambavy efa faly ery",
+  "Inona ary moa ? Toa zazakely soa ?",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Nitomany lay zaza",
+  "Ka nangoraka ny fony,",
+  "Nahatsiaro ny didin i Farao,",
+  "Zaza hebreo ity mantsy ity izao.",
+  "Ontsa, Ontsa ery, raisiko ho ahy ity",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Moa ve mila mpitaiza ? Misy azoko antsoina,",
+  "Hoy ny tenin ny anabaviny,",
+  "Izay naka faingana an-dreniny",
+  "Moa ve fantatrao ?",
+  "Mosesy anie no tao",
+]
+
+[[hymns]]
+number = 155
+title = "ANDRIAMANITRA NAHITA"
+source_file = "lyrics155.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Andriamanitra nahita fa nitombo ny haratsiana",
+  "Tezitra sy tia tena ireo olombelona",
+  "Ho saziako nefa aoka kely aloha i Noa,tsotra fo sy marina",
+  "Dia ho vonjeko izy sy ireo ankohonany",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Manamboara sambo fiara manana rihana.",
+  "kingakinga i Noa nandray ireo fitaovana",
+  "Panpan pan panpan panpan, i Noa namantsika.",
+  "pan, pan pan, pan pan, pan zay no feo henonao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Gaga zendana daholo ireo mpiray tanaana",
+  "Biby kely sy lehibe no indro mi-tandahatra",
+  "Bimbambim bam bimbam boum indro hitanao mandeha",
+  "bim bam, bim bam bim bamboum elefanta ngeza be",
+  "Indro koa ny vitsika ny vorona ny bibidia.",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Tsara lamin i Noa tokoa re ireo biby",
+  "Dia nakaton Andriamanitra ny varavarana",
+  "Njao sasasasa be, latsaka ny orana Njao sasasasa be, miakatra ny rano be",
+  "Maty ringana an ivelany ireo vahoaka be",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "refrain"
+lines = [
+  "Noa nahazo fialofana ary koa fitahiana",
+  "Voavonjy avokoa ireo fianakaviana",
+  "Aoka ho toa an i Noa avokoa isik izao",
+  "Fa tsy ho ela dia ho rava izao tontolo izao raha Jesosy no fialofanao voavonjy ianao",
+]
+
+[[hymns]]
+number = 156
+title = "ESTERA"
+source_file = "lyrics156.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Henoy ity tantara",
+  "Tantara soa",
+  "Tantaran'i Estera",
+  "Tena fandresena tokoa",
+  "Tantaran'i Estera",
+  "Mordekay no solon-drainy",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny vadin'ny mpanjaka",
+  "Vasty izay",
+  "Tsy nanaiky ho",
+  "Tamin'ny fanasana iray",
+  "Tsy nanaiky hiseho",
+  "Fa nanda ilay mpanjaka",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Indro fa tezitra àry",
+  "Ny mpanjaka",
+  "Noaroahina i Vasty",
+  "Tsy ho eo anatrehany",
+  "Noroahina i Vasty",
+  "Tsy ho vadin'ny mpanjaka",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Estera no nasolo",
+  "An'i Vasty",
+  "Fa tsara tarehy izy",
+  "Noho ireo vehivevy teo",
+  "Fa tsara tarehy izy",
+  "Tena tian'ilay mpanjaka",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Tena hendry Estera",
+  "No sady sahy",
+  "Namonjy firenena",
+  "Tamin'olon-dratsy fanahy",
+  "Namonjy firenena",
+  "Tamin'olon-doza be",
+]
+
+[[hymns]]
+number = 157
+title = "INDRAY ANDRO IZAY"
+source_file = "lyrics157.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Indray andro izay Maria",
+  "Sy Marta rahavaviny",
+  "Nampiantrano an'i Kristy",
+  "Ilay sakaiza tiany",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Io mitoetra i Maria",
+  "An-tongotr'i Jeso tia",
+  "Ka mihaino faly ery",
+  "Nahazo anjara soa",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Fa sahirana tokoa",
+  "Nahandro ny sakafony",
+  "Sy nanao 'zay hahasoa",
+  "Marta, ka he niantso",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "\"Tompo ô! mba avelao",
+  "Hanampy ahy re Maria",
+  "Fa tsy vita izay atao",
+  "Fa manahirana ery\"",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "\"Marta,Marta!\" hoy Jeso",
+  "\"Maro ahina ianao",
+  "Nefa zava-dray loha",
+  "No hany tena ilaina",
+]
+
+[[hymns]]
+number = 158
+title = "DANIELA"
+source_file = "lyrics158.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Fa didy jadona no he! navoaka;",
+  "Mpanjaka tokana no hiankohofana",
+  "'Zay manda izany halatsaka",
+  "Ao an-davaka 'zay misy liona",
+  "Efa vonona ny handarapaka",
+  "Satria reraky ny hanoanana",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Daniela sahy dia sahy ka tsy nihemotra",
+  "Maraina sy hariva dia io mivavaka",
+  "Amin'ilay Ray any an-danitra",
+  "'Zay inoany sy itokiany",
+  "Kanjo nony hitany dia tapaka",
+  "Fa halatsaka ao anaty lavaka",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Vonon-kandramatra ireo liona;",
+  "Fa tsy natahotra izany zatovolahy",
+  "Satria manana Andriamanitra",
+  "'Zay matanjaka noho ny liona;",
+  "Tsy nihetsika fa tavela teo",
+  "Lasa mpankato ireo biby ireo",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Nikombombava re ireo liona;",
+  "Voavonjy i Daniela, tena fahasambarana",
+  "Nandeha nody tany an-tranony",
+  "Satria hitafa olona marina",
+  "Andriamanitra dia manafaka",
+  "'Zay rehetra mino toa an'i Daniela",
+]
+
+[[hymns]]
+number = 159
+title = "IZY TELO MIANADAHY"
+source_file = "lyrics159.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Izy telo mianadahy",
+  "'Zay tao Betania",
+  "Maria,Marta,Lazarosy",
+  "Dia tena nifankatia",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Kanjo tratry ny aretina",
+  "I Lazarosy io",
+  "Niharatsy hatrany dia maty",
+  "Indrisy tsy teo Jeso",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Nony tonga Jesosy tia",
+  "Ilay sakaizany",
+  "Onena ny olony Izay",
+  "Ka dia nitomanay koa",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "\"Ry Lazarosy mivoaha\"",
+  "Hoy ny antson'i Jeso",
+  "Dia indro izy nivoaka",
+  "He! Resy ny fasana",
+]
+
+[[hymns]]
+number = 160
+title = "NY ZARIDAINAN'NY FOKO"
+source_file = "lyrics160.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Moa ve mba fantatrareo",
+  "'Lay zaridainako",
+  "Maro ireo voninkazo izay maniry eo",
+  "Ny lisy sy ny pika tena kanto tokoa",
+  "Ny raozy manim-pofona isankarazany",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny foko kely mantsy",
+  "Io zaridaina io",
+  "Jesosy no mikarakara sady Tompony",
+  "Ireo ahidratsy dia hongotany",
+  "Ka dia fatratra tokoa ny zaridainako.",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Jeso Hianao irery",
+  "No hianteherako",
+  "Hanampy ahy mba handresy nyo-ta rehetra",
+  "Ka dia mitoera ao am-poko Ianao",
+  "Arovy tsy ho simba ilay zaridainako.",
+]
+
+[[hymns]]
+number = 161
+title = "MAINTY,FOTSY,MAVO,MENA"
+source_file = "lyrics161.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Mainty re ny zaza Afrikana",
+  "Fotsibe ny Eropeana",
+  "Mavo ny zanaka Sinoa",
+  "Mena kosa ireo Indiana",
+  "Nefa Jeso tia ankizy re",
+  "Mitovy avokoa ireo",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Dadanay dia mpamboly izao",
+  "Ny an'i Solo mpandrafitra",
+  "Dadanao dia mpanefy vy",
+  "Tantsaha ny dadan'i Maria",
+  "'Reo ray sy renintsika koa",
+  "Tian'i Jesosy avokoa",
+]
+
+[[hymns]]
+number = 162
+title = "NATAO MBA HIAHAINO NY SOFINAO"
+source_file = "lyrics162.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Natao mba hiahino ny sofinao",
+  "Nefa raha satana no te ho re",
+  "Dia tapeno tsy ho voataona ianao",
+  "Dia ho faly ny Mpamonjy Lehibe",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ireo varavaran'ny masonao",
+  "Ara-nofo na am-panahy",
+  "Aoka re mba hositranin'i Jesosy",
+  "Na aiza misy anao mihazavà",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Mba tandremo ihany koa ireo molotrao",
+  "Tsy handainga na hoe hamitaka",
+  "Teniteny foana izay fanao",
+  "Ajanony hahafaly an'i Jeso",
+]
+
+[[hymns]]
+number = 163
+title = "FALY AHO MANADIO NY TAVA"
+source_file = "lyrics163.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Faly aho manadio ny tava",
+  "Amin'ny savony dia hadio tokoa",
+  "Tongotra sy tanana sy loha,",
+  "Voadio avokoa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Raha ny fo kosa no maloto",
+  "Jeso tompo no mahay manadio",
+  "Izy no manaisotra ny loto",
+  "Ka ento aminy anio",
+]
+
+[[hymns]]
+number = 164
+title = "HE MITSANGANA AHO"
+source_file = "lyrics164.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "He mitsangana aho",
+  "Toy izao toy izao",
+  "Dia mijoro tsara",
+  "Fa jeso no nanao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Dia miodina aho",
+  "Toy izao toy izao",
+  "Mihodina tsara",
+  "Fa jeso no nanao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Dia mipetraka aho",
+  "Toy izao toy izao",
+  "Mipetraha tsara",
+  "Fa jeso no nana",
+]
+
+[[hymns]]
+number = 165
+title = "RY JESOSIKO IRETO MASOKO"
+source_file = "lyrics165.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ry jesosiko ireto masoko",
+  "Tsy hijery afatsy izay sitrakao",
+  "Ary vonona ireto sofiko",
+  "Handre ny feonao 'zay mamaiko tokoa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Inty ny vavako fa hanambara",
+  "Ny halehiben'ny fitiavanao",
+  "Vonona handeha ireto tongotro",
+  "Tsy hanao afatsy ny marina",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "'Reto tanako sy ny talentako",
+  "Indro ampiasao ho anao ry Tompo",
+  "Ampifaliana no anolorako",
+  "Ho anao ny tenako sy ny fiainako",
+]
+
+[[hymns]]
+number = 166
+title = "JESO TIA NO NANAO MASO ROA"
+source_file = "lyrics166.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jeso tia no nanao maso roa",
+  "Mba ho ahy ny maso roa",
+  "Hijereko ireo zava-tsoa nataony ho ahy",
+]
+
+[[hymns]]
+number = 167
+title = "IZAHO NOMEN'I JESOSY SOFINA KELY"
+source_file = "lyrics167.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Izaho nomen'i jesosy",
+  "Sofina kely anankiroa",
+  "Izay tena sorobidy",
+  "Hihainoko ny zava-tsoa",
+  "Jesosy nanome ahy",
+  "Ireo sofiko hahafantarako",
+  "Hahalalako ny feony",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny sofiko mihaino tsara",
+  "Ny teny soan'i Jesosy",
+  "Ireo.hira sy tantara",
+  "Sy kalokalon'ny vorona",
+  "Jesosy nanome ahy",
+  "Ireo sofiko hahafantarako",
+  "Hahalalako ny feony",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny sofiko mihaino tsara",
+  "Ny teny soan'i Jesosy",
+  "Ireo.hira sy tantara",
+  "Sy kalokalon'ny vorona",
+  "Jesosy nanome ahy",
+  "Ireo sofiko hahafantarako",
+  "Hahalalako ny feony",
+]
+
+[[hymns]]
+number = 168
+title = "TE HO SALAMA VE IANAO?"
+source_file = "lyrics168.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Te ho salama ve ianao ?",
+  "Te ho salama ve ianao ?",
+  "Diovy tsara avokoa",
+  "Ny ao antokan-tranonao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Te ho salama ve ianao ?",
+  "Te ho salama ve ianao ?",
+  "Halaviro ny sigara y",
+  "Fadio koa ny toaka",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Mbola misy anankiray",
+  "Mbola misy anankiray",
+  "Aleveno ny paraky",
+  "Fa manimba anao tokoa",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Aza hadino nefa ity",
+  "Aza hadino anefa ity :",
+  "Jeso no Tompon'ny aina :",
+  "Manatona azy 'zao",
+]
+
+[[hymns]]
+number = 169
+title = "NATAO HITEHAFANA NY TANANA"
+source_file = "lyrics169.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Natao hitehafana ny tanana",
+  "Ary mba handraisana ny kilalao",
+  "Natao handehanana ny tongotra",
+  "Izay noforoninao , Jeso",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Afaka mihetsika ny lohako",
+  "Afaka mamihina ny tanako",
+  "Afaka mihira koa ny vavako",
+  "Izay noforoninao , Jeso",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Hihainoako anao izao ny sofiko",
+  "Hiderako anao.ireo molotro",
+  "Ary hitiavako anao ny fo",
+  "Izay noforoninao , Jeso",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Mahagaga loatra, Jeso tiako !",
+  "Kanto loatra hisaorako anao",
+  "Ny nanaovanao zao tenako izao",
+  "Izay noforoninao , Jeso",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Ndeha handohalika isika izao",
+  "Akambano ireo tananao",
+  "Ireo masonao koa akipio",
+  "Fa hisaotra an'i Jesosy tia",
+]
+
+[[hymns]]
+number = 170
+title = "MASO VE NA TONGOTRA"
+source_file = "lyrics170.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Maso ve na tongotra",
+  "hifampiteny hoe:",
+  "Tsy ilaina ny fisianao fa ampy aho?",
+  "Tsy ny maso sy ny tongotra no 'ndeha hifanao tsinotsinona moa ve ny vatana afaka mba mandeha na koa mba manoratra?",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Raha ny sofina indray",
+  "Hiteny hanao hoe:",
+  "Nahoana aho no tsy mba maso ka hitazana",
+  "Moa ho reko ve hanakoako kipantsona sy anjomara raha maso ihany aho? ka ny maso mijery ny sofina mandre",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ary raha ny tongotra",
+  "No te ho orona",
+  "Dia hahantra indrindra zany izaho ka hitalaho",
+  "Ô! tsy mba izany no deraina f'izy rehetra sa ny ilaina mahasoa satria efa natao hahasoa antsika izy rehetra",
+]
+
+[[hymns]]
+number = 171
+title = "ANANAKO RE"
+source_file = "lyrics171.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ananako re",
+  "Loha tsara be",
+  "Nomen'i Jesosy",
+  "Ô! tsara tarehy",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Indro adoladolako ity lohako",
+  "Jesosy nanome, nanome ny lohako",
+  "Haleloia",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ananako re",
+  "Maso tsara be",
+  "Nomen'i Jesosy",
+  "Ô! tsara tarehy",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Indro akipikipiko 'reto masoko",
+  "Jesosy nanome, nanome ny masoko",
+  "Haleloia",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Ananako re",
+  "Tànana tsara be",
+  "Nomen'i Jesosy",
+  "Ô! tsara tarehy",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Indro ahetsiketsiko 'reto tànako",
+  "Jesosy nanome, nanome ny tàanako",
+  "Haleloia",
+]
+
+[[hymns.stanzas]]
+position = 7
+kind = "verse"
+lines = [
+  "Ananako re",
+  "Tongotra tsara be",
+  "Nomen'i Jesosy",
+  "Ô! tsara tarehy",
+]
+
+[[hymns.stanzas]]
+position = 8
+kind = "refrain"
+lines = [
+  "Indro andehanako 'reto tongotro",
+  "Jesosy nanome, nanome ny tongotro",
+  "Haleloia",
+]
+
+[[hymns]]
+number = 172
+title = "NY SITRAKAO JESOSY"
+source_file = "lyrics172.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Natao mba hihaino ny sofinao",
+  "Nefa raha Satana no re",
+  "Dia tapeno tsy ho voataona ianao",
+  "Dia ho faly ny Mpamonjy Lehibe",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ireo varavaran'ny masonao",
+  "Ara-nofo na am-panahy",
+  "Aoka re mba hositranin'i Jesosy",
+  "Na aiza misy anao mihazavà",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Mba tandremo ihany koa ireo molotrao",
+  "Tsy handainga na hoe hamitaka",
+  "Teniteny foana izay fanao",
+  "Ajanony hahafaly an'i Jeso",
+]
+
+[[hymns]]
+number = 173
+title = "FANIRIANAY TOKOA"
+source_file = "lyrics173.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Fanirianay tokoa",
+  "Raha ny sitraponay no to;",
+  "Nefa ao re ny Anao",
+  "Jeso, no hataonay izao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Mbola kely moa ny tena",
+  "Mbola osa tokoa ny saina",
+  "Fa ny fahendrena re",
+  "Jeso, no mba omeo anay",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Vola tsy anananay",
+  "Fa ny lova any an-dantra",
+  "Nampanantenana anay",
+  "Ampy mba hahasambatra",
+]
+
+[[hymns]]
+number = 174
+title = "AOKA ISIKA HO TSARA FANAHY"
+source_file = "lyrics174.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Aoka isika ho tsara fanahy",
+  "Tsy ho mpampijaly biby",
+  "Aoka isika ho tsara fanahy",
+  "Dia ho faly ery Jeso",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Aoka isika ho tsara fanahy",
+  "Amin'ireo namantsika",
+  "Aoka isika ho tsara fanahy",
+  "Dia ho faly ery Jeso",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Aoka isika mba ho mpankanto",
+  "Ny ray aman-drenintsika",
+  "Aoka isika mba ho mpankanto",
+  "Dia ho faly ery Jeso",
+]
+
+[[hymns]]
+number = 175
+title = "AOKA HO HENDRY"
+source_file = "lyrics175.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ô! rankizy kely,",
+  "Aoka ho hendry ianao",
+  "Sady ho mirandava",
+  "Mahafinaritra",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ô! rankizy kely,",
+  "Mitandrema re",
+  "Mba tsy ho mpandainga",
+  "Fa ho marina e",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ô! rankizy kely,",
+  "Aoka hifankatia",
+  "Jeso no modely",
+  "Izy tena tia",
+]
+
+[[hymns]]
+number = 176
+title = "TIAKO NY HITOVY TSARA AMIN'I JESO"
+source_file = "lyrics176.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "refrain"
+lines = [
+  "Tiako ny hitovy tsara",
+  "Amin'i Jesosy Kristy",
+  "Hiray lova sy anjara",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny ho velona ho Azy",
+  "Sy hiasa toa Azy koa",
+  "Hankatoa sy hanaja",
+  "Mihevitra ny hanome",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "refrain"
+lines = [
+  "Tiako ny hitovy tsara",
+  "Amin'i Jesosy Kristy",
+  "Hiray lova sy anjara",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Ny mivavaka isan'andro",
+  "Tia manampy koa ny hafa",
+  "Fony Jeso mbola zaza",
+  "Nitombo saina sy fitia",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "refrain"
+lines = [
+  "Tiako ny hitovy tsara",
+  "Amin'i Jesosy Kristy",
+  "Hiray lova sy anjara",
+  "Hatrety ka hatrary",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "verse"
+lines = [
+  "Fony Jeso mbola zaza",
+  "Nampianarina ny hino",
+  "Hino Ilay Ray Tsitoha",
+  "'Zay monina ao an-danitra ao",
+]
+
+[[hymns]]
+number = 177
+title = "TENA SAMBATRA AHO"
+source_file = "lyrics177.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tena samabtra aho jeso",
+  "Isan'ireo ondrinao",
+  "Ny ho tia anao tokoa",
+  "No mba tarigetrako",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tsy handaingalainga aho",
+  "Tsy handray izay tsy ahy",
+  "Hiezaka aho ho mpankato",
+  "Sy ho zaza hendry",
+]
+
+[[hymns]]
+number = 178
+title = "REHEFA MIANTSO I NENY"
+source_file = "lyrics178.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Rehefa miantso i neny",
+  "Ka mana hoe:\"Avia\"",
+  "Dia mamaly \"Eny \" aho",
+  "Ka mankato",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Rehefa miantso i neny",
+  "Ka mana hoe:\"Avia\"",
+  "Dia mamaly \"Eny \" aho",
+  "Faly jeso",
+]
+
+[[hymns]]
+number = 179
+title = "TSARA DIA TSARA"
+source_file = "lyrics179.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tsara dia tsara ka mba tiako indrindra",
+  "Ny hitovy toetra amin'i Jeso",
+]
+
+[[hymns]]
+number = 180
+title = "HENOY , INJANY MISY FEO"
+source_file = "lyrics180.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Henoy injany misy feo",
+  "I neny no miantso anao",
+  "Valio haingana tokoa",
+  "Fa tian'i jesosy ny mankato",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Rankizy moa henonareo",
+  "O! Faingáa fa antsoina",
+  "Kinga re mba miteny hoe:",
+  "\"Ahoana tompoko ô \", \"ndreto izahay \"",
+]
+
+[[hymns]]
+number = 181
+title = "AOKA HO MARINA"
+source_file = "lyrics181.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Aoka ho marina",
+  "Malemy fanahy",
+  "Manampy ny hafa",
+  "Toa an'i Jeso tia",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Aoka ho sambatra",
+  "Falifaly koa",
+  "Mihirà, mihobia",
+  "Fa ampian'i Jeso",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Eny ampiany",
+  "Hahatandrina",
+  "Ny lalàna izay",
+  "Didim-pitiavana",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Ô! iza avy no",
+  "Ho any an-danitra",
+  "Tsy iza fa ireo 'zay",
+  "Sakaizan'i Kristy",
+]
+
+[[hymns]]
+number = 182
+title = "NY ADALA NO MANAO HOE"
+source_file = "lyrics182.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ny adala no manao hoe",
+  "Tsy misy Andriamanitra",
+  "Ny adala no manao hoe",
+  "Tsy misy Andriamanitra",
+  "Ireo zava-boary iray manontolo",
+  "Dia asa tànany",
+  "Dia asa tànany",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Na inona na inona ambarany",
+  "Rankizy mba tandremo re",
+  "Na inona na inona ambarany",
+  "Rankizy mba tandremo re",
+  "Ireo teny nianaranao",
+  "Tano ho ampinganao",
+  "Tano ho ampinganao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Jeso Zokinay malala ô",
+  "Indreto re ny zanakao",
+  "Te hanaraka ny teninao",
+  "Sy hanambara izany koa",
+  "Tarigetra soa tazoninay",
+  "Ny ho hendry sy mahay",
+  "Ny ho hendry sy mahay",
+]
+
+[[hymns]]
+number = 183
+title = "TOMPO O! TANTANONAO"
+source_file = "lyrics183.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tompo ô! tantanonao",
+  "Tantano ny dia",
+  "Ho eo anatrehanao tsy haniasia",
+  "Eny an-dalana aleha",
+  "Misy ratsy marobe",
+  "Tazony aho re ry Jeso Tompo Lehibe",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Fantatrao ny ho aviko",
+  "Misy tolona",
+  "Alamino avokoa mba ho vonona",
+  "Dia ho sambatra tokoa",
+  "Sy ho ampoky ny soa",
+  "Tazony aho re ry Jeso Tompo Lehibe",
+]
+
+[[hymns]]
+number = 184
+title = "MOA NY ANKIZY MBA SAHIRANA ?"
+source_file = "lyrics184.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Moa ny ankizy mba sahirana ?",
+  "Moa ny ankizy mba be ahiahy",
+  "Mba sorena tokoa izahay",
+  "Raha mandrahona ny lanitray",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Miezaka isan'andro izahay",
+  "Ny fianarana ho tia anay",
+  "Ho mazoto tsy ho kivy koa",
+  "Fa hikatsaka izay mahasoa",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Raha lehibe, hanana asa izahay",
+  "Ka hanatrika tolona indray",
+  "Nefa Ilay Mpampahery mahay",
+  "No hitarika ny dianay",
+]
+
+[[hymns]]
+number = 185
+title = "MISY LALANA MAHATAHOTRA ?"
+source_file = "lyrics185.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Misy làlana mahatahotra",
+  "Nefa misy antenaiko",
+  "Ny anjely tonga mitaratra",
+  "Izay rehetra alehako",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Eo aloha Jesosy Mpitarika",
+  "Anilako koa ny Fanahy",
+  "Ny anjely tonga miambina",
+  "Ny anjely dia manodidina",
+]
+
+[[hymns]]
+number = 186
+title = "HEREZO NY DIA"
+source_file = "lyrics186.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Herezo ny dia ka matokia",
+  "Tohizo ny ezakao Jeso momba anao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Jeso hitantana ny alehanao,raiso ny Fanahy ka matokia",
+  "Raiso ny tànany ka matokia",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Manandrata feo ka mihirà",
+  "Aza kivy fa jereo Ilay Tomponao",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Jeso hitantana ny alehanao,raiso ny Fanahy ka matokia",
+  "Raiso ny tànany ka matokia",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Ataovy ny asa,eny vitao",
+  "Jesosy hanampy anao raha mino ianao",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Jeso hitantana ny alehanao,raiso ny Fanahy ka matokia",
+  "Raiso ny tànany ka matokia",
+]
+
+[[hymns]]
+number = 187
+title = "TOMPO Ô! FANTATRAO"
+source_file = "lyrics187.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tompo ô, Fantatrao izay ao amp-poko ao",
+  "Fantatrao ny antony raha mitomany aho",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Tompo, fantatrao ny ao am-poko ao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Tompo ô, hitanao ny mba fiezahako",
+  "Ny zavatra rehetra hitanao avokoa",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Tompo, fantatrao ny ao am-poko ao",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Tompo ô, henonao izay fivavahako",
+  "Ny tsiambara teloko tehirizinao tokoa",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Tompo, fantatrao ny ao am-poko ao",
+]
+
+[[hymns]]
+number = 188
+title = "ANDRIAMANITRA MIAMBINA MANDRAKARIVA"
+source_file = "lyrics188.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Raha mandositra Jakoba lavitra ny trano ny",
+  "Andriamanitra niambina azy teo an-dalana",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Raha tao an-davaky ny liona Daniela fahizay",
+  "Andriamanitra niambina azy tsy haninona",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Raha teraka tao Betlehema Jeso fahizay",
+  "Andriamanitra niambina Azy mandrakariva",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Raha tao amin'ny fiara zozoro Mesesy",
+  "Andriamanitra niambina teo amin'ny Neily",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Raha matory aho na milalao fantatro tokoa",
+  "Andriamanitra miambina ahy mandrakariva",
+]
+
+[[hymns]]
+number = 189
+title = "RAHA SENDRA NY MANJO"
+source_file = "lyrics189.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Raha sendra ny manjo",
+  "Hanaraka an'i Jeso",
+  "Raha falifaly fo",
+  "Hanaraka an'i Jeso",
+  "Na ratsy na soa",
+  "Hanaraka an'i Jeso",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Na ho mora na ho mafy",
+  "Hanaraka Anao",
+  "Na hitsiky na hihafy",
+  "Hanaraka Anao",
+  "Ka avia rankizy ô!",
+  "Hanaraka an'i Jeso",
+  "Fa tsara Izy ô",
+  "Hanaraka an'i Jeso",
+  "Miandry Izy izao",
+  "Hanaraka an'i Jeso",
+  "No hirahiranay",
+  "Hanaraka an'i Jeso",
+  "No hirahiranay",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Raha ory ny fanahy",
+  "Hanaraka an'i Jeso",
+  "Tsy misy mampanahy",
+  "Hanaraka an'i Jeso",
+  "Jesosy mitahy",
+  "Hanaraka an'i Jeso",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Na ho mora na ho mafy",
+  "Hanaraka Anao",
+  "Na hitsiky na hihafy",
+  "Hanaraka Anao",
+  "Ka avia rankizy ô!",
+  "Hanaraka an'i Jeso",
+  "Fa tsara Izy ô",
+  "Hanaraka an'i Jeso",
+  "Miandry Izy izao",
+  "Hanaraka an'i Jeso",
+  "No hirahiranay",
+  "Hanaraka an'i Jeso",
+  "No hirahiranay",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Tsy kizvy sanatria",
+  "Hanaraka an'i Jeso",
+  "Tsy mba haniasia",
+  "Hanaraka an'i Jeso",
+  "Jesosy befitia",
+  "Hanaraka an'i Jeso",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Na ho mora na ho mafy",
+  "Hanaraka Anao",
+  "Na hitsiky na hihafy",
+  "Hanaraka Anao",
+  "Ka avia rankizy ô!",
+  "Hanaraka an'i Jeso",
+  "Fa tsara Izy ô",
+  "Hanaraka an'i Jeso",
+  "Miandry Izy izao",
+  "Hanaraka an'i Jeso",
+  "No hirahiranay",
+  "Hanaraka an'i Jeso",
+  "No hirahiranay",
+]
+
+[[hymns]]
+number = 190
+title = "ENTO EO AMIN'I KRISTY NY ENTANAO"
+source_file = "lyrics190.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ento eo amin'i Kristy",
+  "Ny entanao mavesatra ento eo Aminy",
+  "Manantona fa omeny",
+  "Ho anao ny fitsaharana",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ento eo amin'i Kristy",
+  "Ny zava-mahory izay tsy zakanao",
+  "Izy miahy anao tokoa",
+  "Apetraho Aminy avokoa",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ento eo amin'i Kristy",
+  "Ny entanao izao,izay hanohana anao",
+  "Eny, Izy hanampy anao",
+  "Ny herinao dia havaoziny",
+]
+
+[[hymns]]
+number = 191
+title = "AZA MANAHY NY AMPITSO"
+source_file = "lyrics191.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jereo iry vorona manidina iry",
+  "Tsy miasa na mitaon'an-tsompitra",
+  "Ny Ray an-danitra mamelon'azy",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Tsy mainka va ianao 'zay zanany?",
+  "Koa aza manahy ny ampitso ianao",
+  "Ny Ray an-danitra dia tia anao",
+  "Ny entanao apetraho aminy",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Jereo ny voninkazo eny an-tsaha",
+  "Tsy miasa na mamoly sanatria",
+  "Ny Ray an-danitra manafy azy",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Tsy mainka va ianao 'zay zanany?",
+  "Koa aza manahy ny ampitso ianao",
+  "Ny Ray an-danitra dia tia anao",
+  "Ny entanao apetraho aminy",
+]
+
+[[hymns]]
+number = 192
+title = "AROVY RE RY TOMPO TIA"
+source_file = "lyrics192.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Arovy re ry Tompo tia",
+  "Izahay mba tsy haniasia",
+  "Tantano izahay Kristy",
+  "Mba tsy ho solafaka ny dia",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Tompo o!Tantano re",
+  "Na aiza na aiza lalana aleha",
+  "Tompo o!Tantano re",
+  "Fa Ianao no Tompo Lehibe",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Tsy ampy raha ny herinay",
+  "Be ny ratsy izay manintona",
+  "Marefo ka ho lavo indray",
+  "Raha tafasaraka Aminao",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Tompo o!Tantano re",
+  "Na aiza na aiza lalana aleha",
+  "Tompo o!Tantano re",
+  "Fa Ianao no Tompo Lehibe",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Matoky Anao izahay",
+  "Ry Mpitaridalana mahay",
+  "Ianao no hasambaranay",
+  "Sy fiainanay mandrakzay",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Tompo o!Tantano re",
+  "Na aiza na aiza lalana aleha",
+  "Tompo o!Tantano re",
+  "Fa Ianao no Tompo Lehibe",
+]
+
+[[hymns]]
+number = 193
+title = "BE NY MANJO"
+source_file = "lyrics193.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Be ny manjo",
+  "Mandreraka ny fo",
+  "Jeso no jereo",
+  "Ny heriny ekeo",
+  "Raha be ny manjo",
+  "Mandreraka ny fo",
+  "Jesosy no jereo",
+  "Fa tia ny lalany ianareo",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny zava-tsoa",
+  "Zay avy taminao",
+  "Isaorana Anao",
+  "Ry Tompo tia anay",
+  "FA ny fiainanay",
+  "Ankinina Aminao",
+  "Ka mba omeo anay",
+  "NY fitahianao",
+]
+
+[[hymns]]
+number = 194
+title = "SAMBATRA,ENY SAMBATRA"
+source_file = "lyrics194.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Sambatra,eny sambatra eo Aminao,Ray",
+  "Sambatra,eny sambatra fa tafaray",
+  "Sambatra,eny sambatra fa ny Sabata",
+  "No nampiray antsika indray Jeso",
+  "Ny sabata no marika izao",
+  "Amiko sy Aminao,ry Jeso",
+  "Ny Sabata no ahy sy Anao",
+  "Hatramin'izao ka ho mandrakizay",
+]
+
+[[hymns]]
+number = 195
+title = "ANDRO MAHASAMBATRA TOKOA"
+source_file = "lyrics195.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Andro mahasambatra tokoa",
+  "Ny andro Sabata",
+  "Andro nomen'ny Tompontsika",
+  "Ka mahasoa tokoa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Natao ho fahafinaretantsika",
+  "HO fitsaharana",
+  "Andron'i Jeso Tompontsika",
+  "Ho fivavahana",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Tsarovy re ny andro Sabata",
+  "Fa andro masina",
+  "Mitsahara,aza miasa",
+  "Fa andro masina",
+]
+
+[[hymns]]
+number = 196
+title = "TONGA INDRAY NY SABATA"
+source_file = "lyrics196.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tonga indray ny Sabata izao,Tena andro fifalianay",
+  "Hiderana 'zany voninahitrao,Andriamanitray",
+  "Andro izay nitsaharanao",
+  "Mba ho fitsaharana ho anay",
+  "Tahanao sy hamasininao",
+  "Soa ho mandrakizay",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tonga indray ny Sabata izao,Tena andro fifalianay",
+  "Hiderana 'zany voninahitrao,Andriamanitray",
+  "Andro izay Nohamasininao",
+  "Ho tandreman'izay olonao",
+  "Mba handraisan-kery vaovao",
+  "Ho enti-manompo Anao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Tonga indray ny Sabata izao,Tena andro fifalianay",
+  "Hiderana 'zany voninahitrao,Andriamanitray",
+  "Andro izay fahatsiarovana",
+  "Tsy miova ho mandrakizay",
+  "Manda,hery,fiarovana",
+  "Nomenao ho anay",
+]
+
+[[hymns]]
+number = 197
+title = "NDEHA RE HIFALY"
+source_file = "lyrics197.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ndeha re Hifaly",
+  "Fa Sabata anio",
+  "Ndeha re Hifaly",
+  "Fa sabata anio",
+]
+
+[[hymns]]
+number = 198
+title = "ANDRO SABATA FALY AHO"
+source_file = "lyrics198.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Andro Sabata faly aho mitsangatsangana",
+  "Handeha hizaha ny zavaboari'Andriamanitra",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Indro misy hazo lava be sady tsara tarehy",
+  "Jehovah no nanao ahy, hoy izy nanome aloka",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Anaty saha ny sahona iray mitsipika",
+  "Toa niteny hoe:Faly aho Izy namorona ahy",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Ny voronkely iray ambonin'ny hazo",
+  "Mihira hoe:Faly aho Izy namorona ahy",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Ny trondro anakiray anaty rano nitsambikina",
+  "Toa niteny hoe:Faly aho Izy namorona ahy",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "verse"
+lines = [
+  "Toy ny hazo sy sahona,'reo biby hafa koa",
+  "Faly aho mihira hoe:Izy namorona ahy",
+]
+
+[[hymns.stanzas]]
+position = 7
+kind = "verse"
+lines = [
+  "Hariva ny andro,hody aho,ny foko faly",
+  "Misaotra ny Mpahary noho izay rehetra vitany",
+]
+
+[[hymns]]
+number = 199
+title = "HATONIKO NY MPAMONJY"
+source_file = "lyrics199.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Hatoniko ny Mpamonjiko",
+  "Endrey ny hafaliany",
+  "Tonga eto koa ny anjeliny",
+  "izao sabata anio izao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ianao, Jeso, no Mpamonjiko",
+  "Nanome 'zao sabata izao",
+  "Ampianaro sy tariho",
+  "Ho mendrika ny lanitra",
+]
+
+[[hymns]]
+number = 200
+title = "ENDREY MAHAFINARITRA"
+source_file = "lyrics200.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Endrey mahafinaritra",
+  "Ny sabata anio.",
+  "Ny rivotra soa sy madio",
+  "Manga ny lanitra",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Njao misy fofo-manitra",
+  "Alefan'ny Raozy",
+  "Izay ao anaty vazy",
+  "Mahafinaritra",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Andeha re hiangona,",
+  "Misaotra an'i Jeso",
+  "Ka hira re no venteso",
+  "Mba ho fisaorana.",
+]
+
+[[hymns]]
+number = 201
+title = "TONGA NY SABATA RE"
+source_file = "lyrics201.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tonga ny Sabata re mifalia, rankizy maro be.",
+  "Hira lalandava izao",
+  "Toy izany no nanaovan'Andriamanitra azy",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny alika kely manao hoe : o! o!",
+  "o! o! o! o! o! o!",
+  "Toy izany no nanaovan'Andriamanitra azy",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny saka kely manao hoe : mia o!",
+  "mia o! mia o! mia o!",
+  "Toy izany no nanaovan'Andriamanitra azy",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Ny ganagana manao hoe : ga!",
+  "ga! ga! ga! ga! ga! ga! ga!",
+  "Toy izany no nanaovan'Andriamanitra azy",
+]
+
+[[hymns]]
+number = 202
+title = "ANDRO FITO NO NOMENA ANAO"
+source_file = "lyrics202.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Andro fito no nomena anao",
+  "Andro enina no andro iasanao",
+  "Ny fahafito andro masina,",
+  "Ndao ho ao antranon'i Jehovah",
+  "Hidera azy amin'ny fo tokoa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny Sabata, sambatra izahay",
+  "Andro maminay, fitsaharanay",
+  "Ny Baiboly fampianarana,",
+  "Reo tantara marobe fahizay,",
+  "Raki-tsarobidy nomena anay",
+]
+
+[[hymns]]
+number = 203
+title = "'REO ANDRO OMENAO JESO"
+source_file = "lyrics203.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Reo andro omenao Jeso",
+  "Sy ny, herinadro fiasanay koa,",
+  "Andrenesanay ny feonao",
+  "'zay nilazany famindrampo-nao",
+  "Ka isaoranay Anao, Tompo.",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny Sabata 'zay natokanao",
+  "Mba ho andro-nao masina sy soa,",
+  "Ivorianay hianatra aminao",
+  "Ny tantaran'ny avotr'i Jeso,",
+  "Ka isaoranay Anao tokoa.",
+]
+
+[[hymns]]
+number = 204
+title = "NY ANDRO SABATA"
+source_file = "lyrics204.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ny andro Sabata mahasambatra,",
+  "Fa andro ihaonana amin'ny Jeso",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Akory ianao,",
+  "Akory re",
+  "Faly isika mifampiarahaba",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Jeso ato am-poko ka dia faly aho",
+  "Hankalaza ny anarany masina",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Akory ianao,",
+  "Akory re",
+  "Faly isika mifampiarahaba",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Ho tandreman-tsika any andanitra indray",
+  "Ny Sabata, miaraka amin'ny Jeso",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Akory ianao,",
+  "Akory re",
+  "Hoy Jesosykoa miarahaba anao",
+]
+
+[[hymns]]
+number = 205
+title = "SABATA IZAO"
+source_file = "lyrics205.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Sabata izao, tsy miasa izahay",
+  "Midera anao mpamorona,",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "falifaly izahay",
+  "Mahita anao Jeso",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny lanitra mivelatra",
+  "Midera anao mpamorona,",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "falifaly izahay",
+  "Mahita anao Jeso",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Ny vorona manidina",
+  "Midera anao mpamorona,",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "falifaly izahay",
+  "Mahita anao Jeso",
+]
+
+[[hymns.stanzas]]
+position = 7
+kind = "verse"
+lines = [
+  "Ny biby koa miriaria",
+  "Midera anao mpamorona,",
+]
+
+[[hymns.stanzas]]
+position = 8
+kind = "refrain"
+lines = [
+  "falifaly izahay",
+  "Mahita anao Jeso",
+]
+
+[[hymns.stanzas]]
+position = 9
+kind = "verse"
+lines = [
+  "Vonikazo mamerovero",
+  "Midera anao mpamorona,",
+]
+
+[[hymns.stanzas]]
+position = 10
+kind = "refrain"
+lines = [
+  "falifaly izahay",
+  "Mahita anao Jeso",
+]
+
+[[hymns.stanzas]]
+position = 11
+kind = "verse"
+lines = [
+  "Ny zanakao, sabata izao mivory",
+  "Midera anao mpamorona,",
+]
+
+[[hymns.stanzas]]
+position = 12
+kind = "refrain"
+lines = [
+  "falifaly izahay",
+  "Mahita anao Jeso",
+]
+
+[[hymns]]
+number = 206
+title = "DING, DONG, DING, DONG"
+source_file = "lyrics206.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ding, Dong, Ding, Dong",
+  "Ding, O! henoy izao, sabata anio,",
+  "Ding, Dong, Ding, Dong, Ding",
+  "Aoka ho vonona re isika izao.",
+]
+
+[[hymns]]
+number = 207
+title = "FALIFALY RE NY FO"
+source_file = "lyrics207.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Falifaly re ny fo",
+  "Mirana ny sainay koa",
+  "Tratr'izao sabata anio izao",
+  "Ka mihira hoe :",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Hosana, Hosana",
+  "Ho anao, ry Avo indrindra o!",
+  "Ka Haleloia",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny Sabatanao ry Ray",
+  "Dia nataonao ho anay",
+  "Handraisanay fitahiana",
+  "Faly izahay",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Hosana, Hosana",
+  "Ho anao, ry Avo indrindra o!",
+  "Ka Haleloia",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Rehefa mby any aminao",
+  "Izahay zanakao",
+  "Amin'ny sabata toy izao",
+  "Dia manandram-peo",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Hosana, Hosana",
+  "Ho anao, ry Avo indrindra o!",
+  "Ka Haleloia",
+]
+
+[[hymns]]
+number = 208
+title = "ISAN'ANDRO IZAHAY"
+source_file = "lyrics208.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Isan'andro izahay",
+  "Dia miomana tokoa",
+  "Fa miandry ny Sabata",
+  "Ka miasa tsara",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Raha miposaka ny masoandro",
+  "Ny zoma tolakandro",
+  "dia efa madio avokoa",
+  "Ny zava-drehetra",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Na fitafy, na sakafo",
+  "Efa vonona tokoa",
+  "Hafaliana, haravoana",
+  "No mameno ny fo",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Hoy Jehovah : \"Mahatsiarova",
+  "ilay andro sabata",
+  "Hamasino ny sabata",
+  "Fa andron'ny Tompo.",
+]
+
+[[hymns]]
+number = 209
+title = "HO TONGA ILAY ANDRO MALAZA"
+source_file = "lyrics209.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ho tonga ilay andro malaza hanatrehanay anao",
+  "Ho faly ny fonay hahita anao,",
+  "Ry Jeso Mpamonjy o!",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ho hamasinin'ny voavonjy any an-tany vaovao",
+  "Ny andro masin'ny Sabatanao",
+  "Ry Jeso mpamonjy o!",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Mba raiso re ny fiderana asandratray aminao",
+  "Izao sabata ety antany izao,",
+  "Santatry ny rahatrizay.",
+]
+
+[[hymns]]
+number = 210
+title = "NY SEKOLY SABATANAY"
+source_file = "lyrics210.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ny Sekoly Sabatanay",
+  "Dia atrehin'i Jesosy",
+  "Faly aho raha mankao",
+  "Mahita an'i Jeso",
+]
+
+[[hymns]]
+number = 211
+title = "NJAO NY ORA"
+source_file = "lyrics211.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Njao ny ora tik tak tik tak",
+  "Manaitra anao",
+  "Njao ny ora tik tak tik tak",
+  "Miantso hoe \"andao\"",
+]
+
+[[hymns]]
+number = 212
+title = "ATREHONAO JESO"
+source_file = "lyrics212.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Atrehonao Jeso",
+  "Ny fianaranay",
+  "Midira ao am-po,",
+  "Tomoera aminay",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ireo lesona",
+  "Hianaranay",
+  "O! raketo ao",
+  "am-ponay, ry Ray",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Jeso zokinay",
+  "Hazony izahay",
+  "Hanaraka anao,",
+  "Hatramin'izao",
+]
+
+[[hymns]]
+number = 213
+title = "AMPIRIMIKO"
+source_file = "lyrics213.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ampirimiko ny fitaovako",
+  "Efa hody izahay",
+  "Ampirimiko ny fitaovako",
+  "Tsy ho very na iray",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ndao hivoaka mora ry ry, namako.",
+  "Tsy mirotoroto be,",
+  "Fa zanak'Andriamanitra,",
+  "Tia filaminana",
+]
+
+[[hymns]]
+number = 214
+title = "MIEZAKA AHO HAMONJY NY FOTOANA MARINA"
+source_file = "lyrics214.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Miezaka aho hamonjy ny fotoana marina",
+  "Rehefa mankany ampiangonana hivavaka",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Vimbiniko ny Baiboly sy ny lesona",
+  "Mba hianarako ireo tantaran'i Jeso.",
+]
+
+[[hymns]]
+number = 215
+title = "TIK TAK"
+source_file = "lyrics215.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tik tak, Tik tak tonga ny fotoan'izao",
+  "Tik tak, Tik tak, Tik tak Tonga ny fotoan'izao",
+  "Tik tak, Tik tak ka hanomboka izao ka",
+  "Tik tak, Tik tak Sekoly sabata",
+  "Tik tak, Tik tak faly aho manatrika",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tik tak, Tik tak tonga ny fotoan'izao",
+  "Tik tak, Tik tak, Tik tak hihira sy hivavaka",
+  "Tik tak, Tik tak isika manatrika",
+  "Tik tak, Tik tak dia hiresaka ny momba an'i Jesosy",
+]
+
+[[hymns]]
+number = 216
+title = "ATREHONAO RY TOMPONAY"
+source_file = "lyrics216.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Atrehonao, ry Tomponay, ny fianarany",
+  "omeo tsilotsaina re sy fahendrena koa",
+  "omeo tsilotsaina re",
+  "sy fahendrena koa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tahio ny mpampianatray",
+  "Hanao ny sitrakao,",
+  "Hampianatra sy hanabe",
+  "Anay ho olonao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Izay rehetra ataonay",
+  "ampiangonanay",
+  "Ho voninahitrao anie,",
+  "Jesosy Tomponay",
+]
+
+[[hymns]]
+number = 217
+title = "NDI NDAO NDI NDAO LAKOLOSY"
+source_file = "lyrics217.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ndi Ndao Ndi Ndao Lakolosy",
+  "Ndi Ndao Ndi Ndao renao ve?",
+  "Ndi Ndao Ndi Ndao Lakolosy",
+  "Sekoly Sabata izao",
+]
+
+[[hymns]]
+number = 218
+title = "MANGINA"
+source_file = "lyrics218.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Mangina ianao",
+  "Sekoly sabata izao",
+  "Mangina ianao",
+  "Henoy Jesosy miteny",
+]
+
+[[hymns]]
+number = 219
+title = "FALY IZAHAY MANDRAY ANAREO"
+source_file = "lyrics219.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Faly izahay",
+  "Mandray anareo",
+  "Tonga soa amantsara eto",
+  "eto amin'ny sekoly sabata",
+  "Arahaba tongasoa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Faly Jesosy",
+  "Mahita anareo",
+  "Tonga soa amantsara eto",
+  "eto amin'ny sekoly sabata",
+  "Arahaba tongasoa",
+]
+
+[[hymns]]
+number = 220
+title = "EFA AKAIKY NY ORA"
+source_file = "lyrics220.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Efa akaiky ny ora, tik,tak tik,tak",
+  "Hoy ny famantaranadro, tik,tak",
+  "Miainga izao, tik,tak tik,tak",
+  "Ho any amin'ny sekoly sabata vonona",
+]
+
+[[hymns]]
+number = 221
+title = "NY SEKOLY SABATA HIFARANA IZAO"
+source_file = "lyrics221.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ny sekoly sabata,",
+  "Hifarana izao",
+  "veloma, veloma mandra-pihaona indray",
+  "veloma, veloma mandra-pihaona indray",
+]
+
+[[hymns]]
+number = 222
+title = "O ! TIAKO NY MIHIRA"
+source_file = "lyrics222.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "o! o! o! o! o! Tiako tokoa re ny mihira,",
+  "o! o! o! o! o! Tiako tokoa re ny mihira",
+  "Ny hira tiako tokoa sy mamiko",
+  "Dia ireo hiran'ny Baiboly",
+  "Fa mahasoa ny fiainako",
+  "Mamelona ny fo",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "o! o! o! o! o! Tiako tokoa re ny tantara,",
+  "o! o! o! o! o! Tiako tokoa re ny tantara",
+  "tiako sy mamiko ny baiboly,",
+  "tantara mahafinaritra ahy",
+  "Fa mahasoa ny fiainako",
+  "ireo tantara ambarany",
+]
+
+[[hymns]]
+number = 223
+title = "MANORO ANAY NY HALEHA"
+source_file = "lyrics223.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Manoro anay ny haleha isan'andro ny teninao",
+  "Manazava sy manitsy, manome fifaliana",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Manatona an'i Jeso fa ho dioviny ny fonao",
+  "Ny sainao havaoziny, ny lanitra ho lovanao",
+  "olon'ny Kristy ianao efa tonga olombaovao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "O! ry ory sy mijaly lavitra an'Andriamanitra",
+  "Mba minoa an'i Jesosy, manome fiainam-baovao",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Manatona an'i Jeso fa ho dioviny ny fonao",
+  "Ny sainao havaoziny, ny lanitra ho lovanao",
+  "olon'ny Kristy ianao efa tonga olombaovao",
+]
+
+[[hymns]]
+number = 224
+title = "FANTATRO"
+source_file = "lyrics224.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Fantatro fa ny Tompo Jesosy",
+  "Dia tia ny ankizy rehetra",
+  "Misy anefa ny mitsipaka izany",
+  "Izaho kosa mino fa marina",
+  "satria voalazan'ny baiboly",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny tenin'Andriamanitra dia",
+  "ilay teny fahamarinana;",
+  "Misy milaza fa angano ilay baiboly",
+  "Izaho mino fa tsy mamitaka",
+  "antsika akory Andriamanitra",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "refrain"
+lines = [
+  "Misy milaza fa eto ihany",
+  "Ny fiainantsika olombelona",
+  "Izaho anefa mino fa mbola misy koa",
+  "Fiainana soa any andanitra",
+  "dia ny fiainana Mandrakizay",
+]
+
+[[hymns]]
+number = 225
+title = "MATIO-MARKA"
+source_file = "lyrics225.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Matio Marka Lioka Jaona",
+  "Asan'ny Apostoly Romanina",
+  "Koritianina isa roa",
+  "Samy indreo avokoa",
+  "Titosy ary Filemona",
+  "Hebreo sy Jakoba",
+  "Petera isa roa",
+  "Jaona misy telo koa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Galatianina Efesianina",
+  "Filipianina Kolosianina",
+  "Tesalonianina isa roa",
+  "Timoty koa misy roa",
+  "Joda sy Apokalipsy",
+  "Reo no sisa voatanisa",
+  "Ao anaty bokinao",
+  "Dia ny Testameta Vaovao",
+]
+
+[[hymns]]
+number = 226
+title = "HARENA SAROBIDY"
+source_file = "lyrics226.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Harena tena sarobidy",
+  "Ny Baiboly Masina",
+  "Fa ao no misy ireo ireo didy",
+  "Mitondra fiainana",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Ny teninao Jeso tia",
+  "Tena sarobidy aminay",
+  "Hitarika ny mpania",
+  "Hiverina amin'ny Ray",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Fa teny izay manazava",
+  "Ny haizina mitatao",
+  "Ka tiako ho re lalandava",
+  "Hitarika ahy izao",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Ny teninao Jeso tia",
+  "Tena sarobidy aminay",
+  "Hitarika ny mpania",
+  "Hiverina amin'ny Ray",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Izay ambaran'ny Baiboly",
+  "No fahamarinana",
+  "Handresena ny devoly",
+  "Ilay mpaka fanahy",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Ny teninao Jeso tia",
+  "Tena sarobidy aminay",
+  "Hitarika ny mpania",
+  "Hiverina amin'ny Ray",
+]
+
+[[hymns]]
+number = 227
+title = "INOANAO VE ?"
+source_file = "lyrics227.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Inoanao ve ? Inoanao ve ?",
+  "Tia ankizy anie Jeso, Ny Baiboly",
+  "Ny Baiboly no milaza izany re",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Inoanao ve ? Inoanao ve ?",
+  "Fa mamonjy anie Jeso, Ny Baiboly",
+  "Ny Baiboly no milaza izany re",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Inoanao ve ? Inoanao ve ?",
+  "Momba antsika anie Jeso, Ny Baiboly",
+  "Ny Baiboly no milaza izany re",
+]
+
+[[hymns]]
+number = 228
+title = "GEN-EKSO"
+source_file = "lyrics228.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "GenEksoLeviNom",
+  "Deotornom JosMpiRo",
+  "Sam'ray sam'roa Mpanj'ray mpan'roa",
+  "Tant'ray sy roa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "EzNehemEsteJo",
+  "SalOhab",
+  "MpitoTon",
+  "IsaJereFitom Eze",
+  "DanHosJoe",
+  "AmosOba",
+  "Jona Mika",
+  "NahomHaba ZefaHagaZakaMala",
+]
+
+[[hymns]]
+number = 229
+title = "RAHA HANORINA TRANO IANAO"
+source_file = "lyrics229.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Raha hanorina trano ianao",
+  "Aza atao ambony fasika",
+  "Na dia vitanao izy",
+  "Ary toa tsara ery",
+  "Tsy ho ela dia hirodana",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Vatolampy no fidionao;",
+  "mafy ny fototra, tsy mihontsona",
+  "Na dia mikija ny orambe,",
+  "Ny tranonao ho azo antoka e!",
+]
+
+[[hymns]]
+number = 230
+title = "TONGA IZAO NY ORA"
+source_file = "lyrics230.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Mitsangana, tonga izao ny ora",
+  "Mandehana ry tanora !",
+  "Entonao ny hafa-pamonjena",
+  "Mba ho ren'izao tontolo izao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Faly tokoa ity zanakao,",
+  "Ry Mpamonjiko",
+  "Mba hanambara",
+  "Ny fitiavan'i Jeso",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Mitoria amim-pahasahiana",
+  "Sy amin'ny fitiavana",
+  "An'i Jeso maty ho antsika",
+  "Resiny ny fahafatesana",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Faly tokoa ity zanakao,",
+  "Ry Mpamonjiko",
+  "Mba hanambara",
+  "Ny fitiavan'i Jeso",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Ambarao fa io Jesosy io",
+  "Tsy ho ela dia ho avy indray",
+  "Ka ny fonao aoka mba hadio",
+  "Handray ny fiainana mandrakizay",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Ho falifaly ho finaritra",
+  "Ao andanitra",
+  "Mba hanambara",
+  "Ny fitiavan'i Jeso",
+]
+
+[[hymns]]
+number = 231
+title = "TANO AHO, JESO !"
+source_file = "lyrics231.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tano aho Jeso, o!",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ho zanakao, ho zanakao.",
+  "Ho zanakao",
+  "Manoa anao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ho irakao, Ho irakao",
+  "Ho irakao",
+  "hilaza Anao",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Hanompo anao, hanompo anao",
+  "Hanompo anao",
+  "Mandrakizay",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Tohano ny herinao",
+]
+
+[[hymns]]
+number = 232
+title = "MANDEHANA MITORIA"
+source_file = "lyrics232.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Mandehana mitoria",
+  "Io no baiko ho anao",
+  "Aza kivy fa sahia,",
+  "Ny Mahery no momba anao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Mbola misy izay tsy mandre",
+  "Ao anaty haizina",
+  "Miantso mba ho reny",
+  "Sao dia tsiny ho anao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Fa ny Tompo mampahery",
+  "tsy misaraka aminao",
+  "Ka tadiavo ny olombery",
+  "Dia ho sambatra ianao",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Mba ampio ireo mijaly,",
+  "sy mahantra, ory fo",
+  "Ndeha tsaboy ny marary,",
+  "Miezaha mba hanao soa.",
+]
+
+[[hymns]]
+number = 233
+title = "TSY HANGINA AHO"
+source_file = "lyrics233.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Tsy hangina aho, eny tsy hangina",
+  "Noho ny aminao ry Ziona o!",
+  "Ambara-piposaky ny andro",
+  "Hamiratra kanto tokoa",
+  "Ny herimpanahy ato anaty",
+  "Manery ahy hilaza hoe :",
+  "Tsy hangina aho, Tsy hangina aho",
+  "Raha mbola mitempo ny fo",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Hitory ny hafa-pamonjena",
+  "omena anao ry Ziona o!",
+  "Hilazana anao ry Jerosalema o!",
+  "Ny fahamarinana koa",
+  "Izaho tsy hitsaha-miteny",
+  "Ilay endriny kanto sy soa",
+  "Tsy hangina aho, Tsy hangina aho",
+  "Raha mbola mitrmpo ny fo",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny hira hiraiko ho faneva",
+  "Ventesin-tsika hatram'izao",
+  "Hanangan'anao ry salema,",
+  "Hanandratra ny anaranao",
+  "Hanandratr'anao ho fanilo",
+  "Hitaratr'izao rehetr'izao",
+  "Tsy hangina aho, Tsy hangina aho",
+  "Raha mbola mitrmpo ny fo",
+]
+
+[[hymns]]
+number = 234
+title = "MANDEHANA MITORIA"
+source_file = "lyrics234.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Mandehana, mandehana mitoria",
+  "Mandehana, mandehana mitoria",
+  "Ka lazao ny tantaran'i Jesosy",
+  "Tantarao i Jesosy.",
+]
+
+[[hymns]]
+number = 235
+title = "JEHOVAH NAMORONA NY HAZANDRANO LEHIBE"
+source_file = "lyrics235.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jehovah namorona ny hazandrano lehibe",
+  "Ao andranomasina,",
+  "Misaotra Tompo o!",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Jehovah namorona ny elefanta",
+  "matanjaka tokoa",
+  "Misaotra Tompo o!",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Jehovah namorona sakakely be lalao,",
+  "Mierotra moramora",
+  "Misaotra Tompo o!",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Jehovah namorona ny bitro rehetra",
+  "Mitsambikimbikina",
+  "Misaotra Tompo o!",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Jehovah namorona ondry izay manome",
+  "Volon'ondry fotsy",
+  "Tena malefaka",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "verse"
+lines = [
+  "Jehovah namorona ireo gana marobe",
+  "fatra mpilalao rano",
+  "Misaotra Tompo o!",
+]
+
+[[hymns.stanzas]]
+position = 7
+kind = "verse"
+lines = [
+  "Jehovah namorona ireo gidro mailaka,",
+  "Mitsambikimbikina",
+  "Izay mitety hazo",
+]
+
+[[hymns]]
+number = 236
+title = "JESO NANAO NY TRONDRO"
+source_file = "lyrics236.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jesosy nanao reo trondro maro be.",
+  "Izay mahavariana mba hevero ange,",
+  "Ao ny lehibe ao ny madinika",
+  "Ary maro be koa ireo karazany",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Nataon'i Jeso tsara tarehy tokoa.",
+  "Mahafinaritra ery ny lokony,",
+  "misy zany manga, maintso, mena koa",
+  "Samy tsara tsara tokoa ireo karazany",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Moa efa hitanao izireo.",
+  "Miriaria ao anaty rano,",
+  "Toa tiany ery zato fonenany",
+  "Nomen'ny Mpahary hitoerany",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Jeso koa nano reo vorona",
+  "Izay manjak'eny amin'ny habakabaka",
+  "Nataony hamalifaly antsika",
+  "Jeso tianay ireo zava-boary",
+]
+
+[[hymns]]
+number = 237
+title = "ZAVA-DEHIBE TOKOA NO HITA"
+source_file = "lyrics237.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Zava-dehibe tokoa hita ao an'ala ao",
+  "Mahagaga, mahaliana. Ataovy sary antsaina ange",
+  "Elefanta ngezabe, midoladola fandeha",
+  "Jereo reto zanany : Indreo manaraka ny reniny",
+  "Mahavariana fatratra, voarin'Andriamanitra",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Zava-dehibe tokoa ny ao an-dranomasina ao",
+  "Mahagaga, mahaliana. Ataovy sary antsaina ange",
+  "Ireo Trondro ngeza be, mifamoivoy e!",
+  "Mampiseho fahaizana, ka kinga kinga sady mailaka",
+  "Mampiseho fahaizana, ka kinga kinga sady mailaka",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Andrandrao ny lohanao, Jereo ity vorona.",
+  "Mahagaga, mahaliana. Ataovy sary antsaina ange",
+  "Io, misidintsidina, Hay ka hitsikitsika.",
+  "Tsara feo, Jereonareo : fa maila-mailaka ery mandihy",
+  "Tena mahavariana, voarin'Andriamanitra.",
+]
+
+[[hymns]]
+number = 238
+title = "IREO LALOMENA"
+source_file = "lyrics238.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ireo lalomena anaty ony be,",
+  "Ireo Voronkely anaty ala,",
+  "Na ireo madinidinika na ny lehibe",
+  "Dia nomen'ny Tompo fahafahana",
+  "Ka omeo azy ny fahafahany",
+  "Na aiza na aiza no misy azy ireo.",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Na ireo bitro haingana fandeha,",
+  "Na ny tanalahy tsy mba kingakinga",
+  "Na ireo madinidinika na ny lehibe",
+  "Dia nomen'ny Tompo fahafahana",
+  "Ka omeo azy ny fahafahany",
+  "Na aiza na aiza no misy azy ireo.",
+]
+
+[[hymns]]
+number = 239
+title = "SOKATRA"
+source_file = "lyrics239.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Misy sokatra sy sahona mpihira",
+  "ary sakoririka maneno",
+  "Misy hala sy kankana ary orana",
+  "Ampototry ny hazo malahelo",
+  "Kely sy lehibe nataon'ny Tompo,",
+  "Nefa tiako indrindra ireo sokatra",
+  "Endrey, tsara ny lolo sy jorery koa,",
+  "Ny trondro milalao no tiako koa.",
+]
+
+[[hymns]]
+number = 240
+title = "VORONKELY TSARA"
+source_file = "lyrics240.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ao an-tranonay misy saka iray;",
+  "Ny volony tsara sy malefaka.",
+  "Rehefa trotroina izy, mamitsaka",
+  "Mirohondrohona, matory, tsy mihetsika",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Malemy fanahy koa ny sakako.",
+  "Mamitsaka nony safosafoiko,",
+  "Omeko ronono sy sakafo koa;",
+  "Misaotra anao, Jesosy tena tsy foiko",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny mitanina andro dia tiany tokoa",
+  "Manao boribory, toa ondana soa,",
+  "Sakaiza tsy foiko io sakako io",
+  "Misaotra Anao, Jesosy, Misaotra Jeso",
+]
+
+[[hymns]]
+number = 241
+title = "NDRENY FA MIARA-DIA"
+source_file = "lyrics241.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ndreny fa miara-dia, Satria mifankatia",
+  "Ny ondry sy ny liona, Falifaly ery",
+  "Bera, osy, tigra, Miara miara-milalao;",
+  "Ny ondry sy ny liona",
+  "Ravo koa ny ankizy ka",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Mihira an-danitra ao",
+  "Ka mihira avokoa",
+  "Ny any andanitra.",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Tanora sy antitra, sy zazakely koa",
+  "Indreo fa manatitra saotra eram-po",
+  "Ho an'Andriamanitra ,",
+  "'Lay Tompo Ray Tsitoha",
+  "Faly fa voavotra",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Mihira an-danitra ao",
+  "Ka mihira avokoa",
+  "Ny any andanitra.",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Reo anjely marobe, Indreo manandra-peo",
+  "Mihira, Midera hoe :",
+  "Saotra, voninahitra",
+  "Ho an'Andriamanitra;",
+  "Toera-mahasambatra",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Mihira an-danitra ao",
+  "Ka mihira avokoa",
+  "Ny any andanitra.",
+]
+
+[[hymns]]
+number = 242
+title = "JAKO KELY AMBONY HAZO"
+source_file = "lyrics242.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jako kely ambony hazo miantsampi-tsampy",
+  "Sidintsidina, papango misangodina",
+  "Mahaliana ireo biby, mba diniho ange",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Manan'endrika sy loko fatratra e!",
+  "Tiako mba ho jerena akaiky ireo biby ireo",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Omby ao anaty vala tena tsara volo",
+  "Voronkely ao an'ala",
+  "Misio-tsioka",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Manan'endrika sy loko fatratra e!",
+  "Tiako mba ho jerena akaiky ireo biby ireo",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Jereo ny alika kely mahafatifaty",
+  "Sangisangy no ataony",
+  "Miantsambotra",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "refrain"
+lines = [
+  "Manan'endrika sy loko fatratra e!",
+  "Tiako mba ho jerena akaiky ireo biby ireo",
+]
+
+[[hymns]]
+number = 243
+title = "AMBARAKO AMINAO"
+source_file = "lyrics243.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ambarako aminao",
+  "Zava-baovao",
+  "Mety hahaliana anao",
+  "Ndeha haka toerana",
+  "Ny ondry sy ny liona,",
+  "Tena mahazendana re",
+  "Bitro sy gidro koa",
+  "Miaraka tsara jereo",
+  "Bitro sy gidro koa",
+  "Miaraka tsara jereo",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Reo bibidia zay masiaka",
+  "Halemy fanahy",
+  "Reo adiady tsy hita",
+  "Tsy misy ny mampanahy",
+  "Tena Zava-baovao",
+  "Aiza re no misy izany?",
+  "Tiako ho hita ka lazao;",
+  "Lazalazao, eny ambarao",
+  "Tiako ho hita ka lazao;",
+  "Lazalazao, eny ambarao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ho feno ny hafaliana",
+  "Ka asaiko ianao",
+  "Handry fahalemana isika",
+  "Fa manana an'i Jeso.",
+  "Tsy ho ela intsony re",
+  "Ho tanteraka ireo",
+  "Aoka mba hiomana e!",
+  "Ho amin'izany ianao.",
+  "Aoka mba hiomana e!",
+  "Ho amin'izany ianao.",
+]
+
+[[hymns]]
+number = 244
+title = "VORONKELY TSARA"
+source_file = "lyrics244.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Voronkely tsara",
+  "Voronkely tsara",
+  "Jeso no nanao",
+  "Ny vorona manidina",
+]
+
+[[hymns]]
+number = 245
+title = "Mihira indray ny vorona"
+source_file = "lyrics245.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Mihira indray ny vorona , kio kio kio kio kio kio",
+  "Misaotra an'i Jesosy Tompony",
+  "Misio-tsioka ao anaty ampanga,",
+  "Milaza hoe: Jeso tia ahy sy ianao.",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny Tompo no nampianatra anao",
+  "Feon-kira tsara toy izany",
+  "Faly ery ny mihaino anao",
+  "Zahay ankizy koa mba mifaly",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Isaoranay, ry Jeso Ianao",
+  "Namorona voron-tsara feo",
+  "Atolotray ny hira izao",
+  "Ho fiderana anao, Jeso, ekeo.",
+]
+
+[[hymns]]
+number = 246
+title = "Ry Voronkely mangamanga"
+source_file = "lyrics246.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ry voronkely mangamanga",
+  "Tiako",
+  "Misio-tsioka ao anaty ampanga,",
+  "Milaza hoe: Jeso tia ahy sy ianao.",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny Tompo no nampianatra anao",
+  "Feon-kira tsara toy izany",
+  "Faly ery ny mihaino anao",
+  "Zahay ankizy koa mba mifaly",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Isaoranay, ry Jeso Ianao",
+  "Namorona voron-tsara feo",
+  "Atolotray ny hira izao",
+  "Ho fiderana anao, Jeso, ekeo.",
+]
+
+[[hymns]]
+number = 247
+title = "Izay rehetra manan'aina"
+source_file = "lyrics247.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Izay rehetra manan'aina, Samy mila ravoravo koa:",
+  "Na ny Biby any an'Ala, na ny vonikazo soa,",
+  "Ny olona rehetra eto antany Dia mila toy izany koa.",
+  "Mangetaheta aok'izany raha lavitra rano.",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny fon-tsika sy ny fanahy, Tena mila rano tokoa;",
+  "Rano velona madiotsara sy mahafapo",
+  "Ireo tenin'ny Baiboly, no mamelona ny fanahy.",
+  "Io no rano izay mitondra aina ho mandrakizay.",
+]
+
+[[hymns]]
+number = 248
+title = "Jesosy nanao ny masoandro"
+source_file = "lyrics248.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jeso no nanao ny masoandro",
+  "Hampifalifaly ahy re",
+]
+
+[[hymns]]
+number = 249
+title = "He tiako tokoa ny tontolo"
+source_file = "lyrics249.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Indro misy lolo kely",
+  "Lolo kely, lolo kely",
+  "'Zay nataon'i Jesosy,",
+  "Misidina ambony.",
+]
+
+[[hymns]]
+number = 250
+title = "Jereo ny Voronkely"
+source_file = "lyrics250.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jereo ny voronkely mihira, milalao",
+  "Ny biby mikarenjy 'zay ao an'ala ao",
+  "Ny vonikazo koa sy bozaka aman'ahitra",
+  "Ny kintana tomefy 'zay haingon-danitra,",
+  "Ny Masoandro koa sy volana baliaka,",
+  "ary koa ny rahona fotsy sy botsiaka",
+  "Dia mba tantarao ary koa lazao raha",
+  "mety ho takatrao ny Sain'ilay Mpanao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Manenika ny tany ny vonikahitrao,",
+  "Ry Tompo sy mpitahy izao rehetr'izao",
+  "Ny voaary manontolo zay efa noforoninnao,",
+  "Mitory avokoa fa hendry Ianao",
+  "Ny lanitra ao ambony sy izay ety antany,",
+  "Na ireo tsy hita sy mbola takon'any,",
+  "zahay ankizy koa vory eto anio",
+  "Dia manambara indray fa hendry Ianao.",
+]
+
+[[hymns]]
+number = 251
+title = "Raha lolo kely aho"
+source_file = "lyrics251.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Raha lolo kely aho, Misaotra Ray noho ireo elatro",
+  "Raha vorona manidina aho. Ho entiko ny hafatrao",
+  "Raha trondro kosa indray, any anaty rano aho no hidera anao",
+  "Misaotra Ray nanao ahy toy izao",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Ho deraina anie ny Tompo lehibe.",
+  "he faly ny fo, tena sambatra koa.",
+  "Misaotra ray nanao ahy toy izao",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Raha kankana kely aho, Hiolikolika an-tany ao",
+  "raha toa voay kosa indray, hitsiky be ny vavako",
+  "Raha bera voloina be Ianao no nanao ka isaorako re:",
+  "Misaotra Ray nanao ahy toy izao",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "refrain"
+lines = [
+  "Ho deraina anie ny Tompo lehibe.",
+  "he faly ny fo, tena sambatra koa.",
+  "Misaotra ray nanao ahy toy izao",
+]
+
+[[hymns]]
+number = 252
+title = "Nisy voa kely izay latsaka"
+source_file = "lyrics252.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Nisy voa kely izay latsaka,",
+  "Ao anaty tany voaomana",
+  "Mbola nitoetra elaela tao,",
+  "Toa sondrian-tory, tsy nihetsika.",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tiany ny miaraka mba milalao",
+  "Amin'ny alika keliny,",
+  "Ny mizaha ireo biby eny antsaha",
+  "Tena tiany koa",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Indro ny masoandro tonga hampifoha,",
+  "Mitondra hafanana tena mahasa.",
+  "Avy koa ny orana nanondraka.",
+  "Dia nisy tsiry, 'Zay nipoitra.",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Nitombo hatrany ka nandravina",
+  "'Lay zavamaniry 'zay maroroka.",
+  "Namontsina koa sy namelana",
+  "Jeso, mahagaga, ny asa vitanao.",
+]
+
+[[hymns]]
+number = 253
+title = "Endrey, Endrey Ny hatsaran'ny lanitra"
+source_file = "lyrics253.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Endrey, Endrey, ny hatsara'ny lanitra.",
+  "Tsara ny lanitra",
+  "Tsara ny lanitra",
+  "Tsara tokoa, tsara tokoa",
+]
+
+[[hymns]]
+number = 254
+title = "He tiako tokoa ny tontolo"
+source_file = "lyrics254.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "He tiako tokoa ny tontolo",
+  "'zay noharian'Andriamanitra",
+  "Kanto loatra, mahagaga koa",
+  "Nataony ho ahy sy ho anao koa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ianao tia ahy, Izaho koa tiany",
+  "Endrey 'zany fitiavany.",
+  "'zao rehetra izao,'Zay tsara tokoa",
+  "Nataony ho ahy sy ho anao",
+]
+
+[[hymns]]
+number = 255
+title = "Jereo ny avana"
+source_file = "lyrics255.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jereo ny avana, tsara tokoa",
+  "Jereo ery andanitra.",
+  "Jereo ny lokony nataon'i Jesosy",
+  "Mahafinaritra",
+]
+
+[[hymns]]
+number = 256
+title = "He feno vonikazo soa"
+source_file = "lyrics256.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "He ! feno vonikazo soa 'zao tontolo",
+  "He ! feno soa sy manitra.",
+  "Jehovah no namorona",
+  "Jehovah no namorona azy ireny",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "He ! feno vorona izay faly ery, faly ery",
+  "he ! feno vorona izao tontolo izao.",
+  "Jehovah no namorona",
+  "Jehovah no namorona azy ireny",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "He ! feno kintana tokoa, tena mamiratra",
+  "He ! feno kintana ery ny lanitra.",
+  "Jehovah no namorona",
+  "Jehovah no namorona azy ireny",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Nameno ny foko tokoa ny fitiavanao",
+  "Ny fitiavanao Andriamanitra",
+  "Misaotra Anao, ry Tompo o,",
+  "Ny foko feno fitiavana Anao",
+]
+
+[[hymns]]
+number = 257
+title = "Fony mbola zaza toa anay Jeso"
+source_file = "lyrics257.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Fony mbola zaza toa anay Jeso",
+  "Dia mba nitsangatsangana",
+  "sy nioty vonikazo manitra",
+  "Tao antsahany.",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Tiany ny miaraka mba milalao",
+  "Amin'ny alika keliny,",
+  "Ny mizaha ireo biby eny antsaha",
+  "Tena tiany koa",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ireo saka kely ao antranony",
+  "Mahafinaritra Azy ery",
+  "Ny zava-boaary tsy ankanavaka",
+  "Samy tiany",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Niasa mba hanampy an-drainy sy ny reniny,",
+  "Ilay Jesosy mpankato",
+  "Nianatra ny tenin'Andriamanitra",
+  "sy nivavaka",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Ny ho toa Anao koa Jeso o",
+  "No mba irinay fatratra",
+  "Ampianaro hanana ny toetranao",
+  "Izahay izao.",
+]
+
+[[hymns]]
+number = 258
+title = "Iza ary no nahary ?"
+source_file = "lyrics258.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Iza ary no nahary, Ny voay sy ny vitsika?",
+  "Avy aiza koa ny tany, ny volana sy kintana ?",
+  "Reo sifotra sy tanalahy mamindra mora dia mora",
+  "Mba mahagaga loatra sy tena mahatalanjona",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "iza ary no nahary, ny goaika sy ny tsintsina ?",
+  "Avy aiza koa ny voanjo, ny paoma sy ny voaloboka ?",
+  "Ny trozona ny antsantsa koa biby masiaka avokoa",
+  "Mba mahagaga loatra sy tena mahatalanjona",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Iza ary no nahary, ny raozy, pika, lisy koa ?",
+  "Avy aiza koa ny vary, Ny saonjo, katsaka, Laisoa ?",
+  "Reo olona samihafa koa : fotsy sy mainty, mena koa",
+  "Jehovah Ray, Mpahary no nahavita ireo tokoa",
+]
+
+[[hymns]]
+number = 259
+title = "Ny hazavana vao maraina"
+source_file = "lyrics259.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ny hazavana vao maraina, manao hoe:",
+  "Jehovah namorona ahy",
+  "Mbamin'ireo loko mahafinaritra",
+  "Ny andro voalohany",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny lanitra mangamanga manao hoe:",
+  "Jehovah namorona ahy",
+  "sy ireo rahona 'zay namako",
+  "Ny andro faharoa",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Hoy ireo ny raozy kely 'zay tsaratarehy",
+  "Jehovah namorona ahy",
+  "Mbamin'ireo vonikazo marobe",
+  "Ny andro fahatelo",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "hoy koa ny volana baliaka",
+  "Jehovah namorona ahy",
+  "Mbamin'ireo kintana manjopiaka",
+  "Ny andro fahaefatra",
+]
+
+[[hymns.stanzas]]
+position = 5
+kind = "verse"
+lines = [
+  "Ramatoa Ragàna manambara hoe:",
+  "Jehovah namorona ahy",
+  "Miaraka amin'ireo fianakaviako",
+  "Ny andro fahadimy",
+]
+
+[[hymns.stanzas]]
+position = 6
+kind = "verse"
+lines = [
+  "Ilay reniakoho-nay manao hoe :",
+  "Jehovah namorona ahy",
+  "Miaraka amin'ireo fianakaviako",
+  "Ny andro fahadimy",
+]
+
+[[hymns.stanzas]]
+position = 7
+kind = "verse"
+lines = [
+  "Ramatoa Rasaka manambara hoe:",
+  "Jehovah namorona ahy",
+  "Miaraka amin'ireo fianakaviako",
+  "Ny andro fahaenina",
+]
+
+[[hymns]]
+number = 260
+title = "Mba Jereonao ange misy rahona"
+source_file = "lyrics260.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Mba jereonao ange, Misy rahona mainty be,",
+  "'Zay mandrakotra ny lanitra.",
+  "Zao no ambarany aminao. Hovy ny izao",
+  "Ny zava-maniry rehetra ho tondrahana.",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Mba jereonao ange, ity rahona,",
+  "Akaiky hilatsaka izao ny orana.",
+  "He tsara tarehy tokoa 'Zay jeren'ny masonao.",
+  "Ho avy izao ny orana 'zay nandrasana",
+]
+
+[[hymns]]
+number = 261
+title = "Ny Tompo no nahary"
+source_file = "lyrics261.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ny Tompo no nahary Izao rehetra hita izao",
+  "Ny tendrombohitra avo, ny lohasaha lalina",
+  "Ny fahendreny lehibe namoronany i! i! i!",
+  "Ny teniny mahery no mampitoetra ireo.",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ny alina sy andro mizara ny fotoana",
+  "Volana sy masoandro mitondra hery velona.",
+  "Tsy diso ny anjarany 'Reo biby marobe e! e! e!",
+  "Andriamanitra no mpanome fiainana azireo",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "'Reo zava-manan'aina manerana ny tany koa",
+  "Ireo zava-maniry, vonikazo madera soa",
+  "Dia mankalaza avokoa an'Andriamanitra a! a! a!",
+  "Derainay ianao, Ray, Mpahary sy Mpamonjy anay.",
+]
+
+[[hymns]]
+number = 262
+title = "Iza no nanao ity"
+source_file = "lyrics262.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Iza no nanao ity",
+  "Vonikazo tsara ity",
+  "Jeso no nanao ity",
+  "Vonikazo tsara ity",
+]
+
+[[hymns]]
+number = 263
+title = "Mba iza no nanao ny voninkazo"
+source_file = "lyrics263.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Mba iza no nanao",
+  "ireo vonikazo",
+  "'Zay tsara tarehy?",
+  "Jeso tia.",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Mba iza no nanao",
+  "Ireo voron-kely",
+  "'Zay tsara tarehy?",
+  "Jeso tia.",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Mba iza no nanao",
+  "Ny lanitra manga",
+  "'Zay tsara tarehy?",
+  "Jeso tia.",
+]
+
+[[hymns]]
+number = 264
+title = "Jehovah nanao ny tantely"
+source_file = "lyrics264.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jehovah nanao ny tantely,",
+  "Ny vonikazo, Ny rahona",
+  "sy ny Masoandro koa",
+  "'Zay tsara tokoa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Jehovah nanao ny vitsika",
+  "ary ny trondro",
+  "Izy no nanao ny vorona",
+  "'Zay tsara tokoa",
+]
+
+[[hymns]]
+number = 265
+title = "Avy ny orana"
+source_file = "lyrics265.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Avy ny orana mihira hoe:",
+  "\"Moa fantatrao ?, Jeso tia anao !\"",
+  "Avy ny orana mihira hoe :",
+  "Jeso tia anao",
+]
+
+[[hymns]]
+number = 266
+title = "EFA AKAIKY NY ORA"
+source_file = "lyrics266.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "He, tena kanto loatra re",
+  "Ny lokon'iry avana.",
+  "Tsy tratry ny orana milatsaka",
+  "fa vao maika mamiratra sy mavana",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Endrey izany lokony",
+  "Nataon'Andriamanitra:",
+  "volomparasy, mena sy vony",
+  "maitso, mavo, manga ho haingon-danitra",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny erika manify koa,",
+  "Tsy mahavasoka azy re.",
+  "Sarin'ilay fitiavana soa.",
+  "'Zay naseho hamonjena ny marobe",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Raha indro fa misoritra",
+  "Ny avana eny andrahona",
+  "Tsarovy re fa andriamanitra",
+  "Manana fitia tsy mba semban-drahona",
+]
+
+[[hymns]]
+number = 267
+title = "Voankazo mamy"
+source_file = "lyrics267.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Voankazo mamy, mamy,",
+  "Iza re no nanao ity ?",
+  "Voankazo mamy mamy,",
+  "Jeso nanao azy ho ahy.",
+]
+
+[[hymns]]
+number = 268
+title = "Raha lolo kely aho izay"
+source_file = "lyrics268.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Raha lolo kely aho izay,",
+  "Afaka nanidin-tsidina",
+  "Dia niakatra hiakatra any andanitra",
+  "Ao Jeso no miandry ahy",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Raha tantely ihany koa,",
+  "Nitety isam-baravarana",
+  "Hampitrak'ireo reraka sy kivy fo,",
+  "Raha tantely ihany koa.",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Na dia trondro kely aza re,",
+  "Afaka mitety ranobe,",
+  "izao tontolo izao, na ny lavitr'aza",
+  "Dia handre ny feon'i Jeso",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Indro fa nakizy aho moa,",
+  "Ny ataoko dia ny mankato",
+  "An'i Dada, neny sy ireo zoky koa,",
+  "Ka hanaiky izay mahasoa.",
+]
+
+[[hymns]]
+number = 269
+title = "JEREO ANGE"
+source_file = "lyrics269.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Jereo ange'ty paoma",
+  "masaka ampotony",
+  "Matsiro, mahasalama",
+  "Misaotra Jeso o!",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Jereo ange'ty manga,",
+  "Masaka ampotony",
+  "Matsiro, mahasalama",
+  "Misaotra Jeso o!",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Jereo ange'ty paiso",
+  "Masaka ampotony",
+  "Matsiro, mahasalama",
+  "Misaotra Jeso o!",
+]
+
+[[hymns.stanzas]]
+position = 4
+kind = "verse"
+lines = [
+  "Jereo ange'ty poara",
+  "Masaka ampotony",
+  "Matsiro, mahasalama",
+  "Misaotra Jeso o!",
+]
+
+[[hymns]]
+number = 270
+title = "Ny hazo mamelana"
+source_file = "lyrics270.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ny hazo mamelana,",
+  "Voron-kely indreo misio-tsioka",
+  "Ny hazo mamelana,",
+  "Ny vorona falifaly",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "refrain"
+lines = [
+  "Fa ny ao am-poko ao,",
+  "Hafaliam-be tokoa,",
+  "Azo antoka satria,",
+  "Valona Jesosy tia",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Ny ankizy ravo koa,",
+  "Fa mamiratra ny masoandro",
+  "Midola fa faly",
+  "ireo ankizy milalao.",
+]
+
+[[hymns]]
+number = 271
+title = "Mba iza re no nanao ny avana ?"
+source_file = "lyrics271.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Mba iza re no nanao ny avana ?",
+  "He fantatro fa Jesosy izay tia ahy tokoa",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Nataony tsara tarehy ny avana",
+  "Fa tiany mba ho fantatro ny fitiavany",
+]
+
+[[hymns]]
+number = 272
+title = "Ireo kintan-kely"
+source_file = "lyrics272.html"
+
+[[hymns.stanzas]]
+position = 1
+kind = "verse"
+lines = [
+  "Ireo kintan-kely eny andanitra",
+  "'Zay mamiratra ery ambony ery",
+  "Mitangorona ho vahindanitra,",
+  "Manambara fa tsara Jesosy tia.",
+]
+
+[[hymns.stanzas]]
+position = 2
+kind = "verse"
+lines = [
+  "Ireo kintana 'zay alin-kisa ireo,",
+  "Nefa tazan-tsika na dia lavitra,",
+  "Samy mihira na dia tsy misy feo",
+  "Hoe: \"Jesosy dia be voninahitra\"",
+]
+
+[[hymns.stanzas]]
+position = 3
+kind = "verse"
+lines = [
+  "Misaotra, Jeso oh, nohony kintana,",
+  "Nataonao mazava mahafinaritra,",
+  "'Zay mampiseho ny endrika mirana,",
+  "Sy ny \"fitiavan'Andriamanitra\"",
+]
